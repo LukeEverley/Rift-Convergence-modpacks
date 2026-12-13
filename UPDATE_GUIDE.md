@@ -88,6 +88,27 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 ---
 
 <details>
+<summary><b>Update Patch v1: mod tambahan (klik)</b></summary>
+
+[Update Patch v1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1) menambah 8 mod (senjata TaCZ dan pendukungnya). Isinya hanya daftar unduhan, jadi pemain yang sudah punya mod lain tidak mengunduh ulang apa pun. Tutup Minecraft, lalu salin teks di bawah ke Antigravity.
+
+```text
+Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh hal lain:
+1. Cari folder profil Minecraft yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar" di lokasi ini:
+   - Modrinth: %APPDATA%\ModrinthApp\profiles\*
+   - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
+   - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
+   Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu, berhenti dan tanyakan folder Minecraft saya.
+2. Tanyakan saya: ini untuk bermain (klien) atau untuk server saya? Download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/sds_patch_v1.json ke %TEMP%\sds_patch_v1.json.
+3. Klien: pasang semua entri dari "server_dan_client" dan "client_saja". Server: hanya "server_dan_client".
+4. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Jangan menyentuh mod lain.
+5. Untuk setiap entri di "manual" yang belum ada di <Profile>\mods\: pembuatnya meminta unduhan lewat situsnya, jadi tampilkan "halaman" dan nama filenya ke saya dan buka folder <Profile>\mods\ supaya saya tinggal klik Download dan menaruh filenya ke sana. Jangan dilewati diam-diam.
+6. Hapus %TEMP%\sds_patch_v1.json lalu laporkan mod yang terpasang dan yang gagal.
+```
+
+</details>
+
+<details>
 <summary><b>Ganti keybind (tiga pilihan, klik)</b></summary>
 
 Pilih satu preset sesuai gaya mainmu dari [release Keybind](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind):
