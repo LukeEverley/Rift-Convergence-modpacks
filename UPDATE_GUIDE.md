@@ -20,8 +20,25 @@ Mau ganti tombol? Ada di [release Keybind](https://github.com/LukeEverley/Seven-
 **Pakai Modrinth (paling gampang):**
 1. Download paket pilihanmu dari Release 1.
 2. Di Modrinth App, pilih **Add instance**, lalu **From file**, dan pilih file `.mrpack` tadi.
-3. Setelah selesai, download `SDS-Lengkapi-Mod.bat` dari Release 1 dan jalankan sekali. Ia mengunduh mod sisa yang tidak ada di Modrinth.
+3. Tutup Minecraft, lalu salin prompt **Lengkapi mod** di bawah ke Antigravity. Dia mengunduh mod sisa yang tidak ada di Modrinth (daftarnya sudah ada di dalam paket).
 4. Jalankan game.
+
+<details>
+<summary><b>Prompt Lengkapi mod (klik)</b></summary>
+
+```text
+Lengkapi mod modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal lain:
+1. Cari folder profil Minecraft yang punya file sds_mod_tambahan.json di lokasi ini:
+   - Modrinth: %APPDATA%\ModrinthApp\profiles\*
+   - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
+   - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
+   Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu, berhenti dan tanyakan folder Minecraft saya.
+2. Baca <Profile>\sds_mod_tambahan.json. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Jangan menyentuh mod lain.
+3. Untuk setiap entri di "manual" yang belum ada di <Profile>\mods\: pembuatnya meminta unduhan lewat situsnya, jadi tampilkan "halaman" dan nama filenya ke saya dan buka folder <Profile>\mods\ supaya saya tinggal klik Download dan menaruh filenya ke sana. Jangan dilewati diam-diam.
+4. Laporkan jumlah mod yang terpasang dan yang gagal.
+```
+
+</details>
 
 **Pakai CurseForge atau TLauncher:** salin prompt di bagian **Baru pertama kali main** paling bawah ke Antigravity. Dia yang mengurus semuanya.
 
@@ -50,7 +67,8 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 4. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (jangan sentuh mod .jar lain), lalu salin semua .jar dari pack\overrides\mods\ ke <Profile>\mods\.
 5. Salin isi pack\overrides\config\ ke <Profile>\config\ (timpa jika sudah ada). Jangan sentuh options.txt.
 6. Baca pack\modrinth.index.json. Untuk setiap entri di files[] yang belum ada di <Profile>\ (cek path dan SHA-1), download dari downloads[0] ke <Profile>\<path>. Lewati yang sudah ada dan cocok.
-7. Hapus %TEMP%\sds_patch_update\, pastikan tepat ada 1 file The-Seven-Deadly-Sins-*.jar di mods\, lalu laporkan hasilnya.
+7. Salin pack\overrides\sds_mod_tambahan.json ke <Profile>\. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Untuk setiap entri di "manual" yang belum ada: tampilkan "halaman" ke saya dan buka folder <Profile>\mods\ supaya saya yang klik Download.
+8. Hapus %TEMP%\sds_patch_update\, pastikan tepat ada 1 file The-Seven-Deadly-Sins-*.jar di mods\, lalu laporkan hasilnya.
 ```
 
 </details>
@@ -63,8 +81,9 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
    - **CurseForge:** klik profil, titik tiga, **Open Folder**.
    - **TLauncher:** buka `%APPDATA%\.minecraft` (atau `%APPDATA%\.minecraft\versions\<nama-profil>` kalau opsi folder terpisah aktif).
 4. Di folder `mods` profil, **hapus** file `The-Seven-Deadly-Sins` yang lama, lalu salin semua `.jar` dari `overrides/mods` di dalam zip.
-5. Salin folder `overrides/config` dari zip ke folder `config` profil (pilih timpa).
-6. Jalankan game.
+5. Salin folder `overrides/config` dari zip ke folder `config` profil (pilih timpa), dan file `overrides/sds_mod_tambahan.json` ke folder profil.
+6. Kalau patch ini menambah mod, jalankan prompt **Lengkapi mod** di atas.
+7. Jalankan game.
 
 ---
 
@@ -122,17 +141,15 @@ Pasang baru modpack Seven Deadly Sins untuk TLauncher / CurseForge / folder manu
 1. Cek folder profil di %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\* (khususnya versi NeoForge 1.21.1) dan %USERPROFILE%\curseforge\minecraft\Instances\*, lalu tanyakan dulu ke saya:
    - Folder profil mana yang mau dipakai sebagai <Profile>
    - Pilih paket Low PC (tanpa shader/efek berat) atau High PC (lengkap dengan shader)
-2. Setelah saya jawab, download ke %TEMP%\sds_fresh_install\ dua file dari Release 1:
-   - Paket pilihan:
-     - Low PC: https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/SDS-Low-PC.mrpack
-     - High PC: https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/SDS-High-PC.mrpack
-   - Pelengkap mod: https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/SDS-Lengkapi-Mod.bat
+2. Setelah saya jawab, download ke %TEMP%\sds_fresh_install\ paket pilihan dari Release 1:
+   - Low PC: https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/SDS-Low-PC.mrpack
+   - High PC: https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/SDS-High-PC.mrpack
 3. Ekstrak file .mrpack (format ZIP) ke %TEMP%\sds_fresh_install\pack\:
    - Salin seluruh isi overrides\config\ ke <Profile>\config\ (timpa jika sudah ada).
    - Salin semua .jar dari overrides\mods\ ke <Profile>\mods\.
    - Untuk overrides\options.txt: jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, backup dulu ke options.txt.backup_sds lalu ganti/tambahkan hanya baris "key_" dari overrides\options.txt.
    - Baca modrinth.index.json, lalu untuk setiap entri di files[] yang env.client bukan "unsupported", download dari downloads[0] ke <Profile>\<path> (buat folder induk otomatis). Lewati file yang sudah ada dengan SHA-1 cocok; cek SHA-1 setiap file yang diunduh.
-4. Set environment variable SDS_PROFILE=<Profile> lalu jalankan SDS-Lengkapi-Mod.bat (kirim Enter ke stdin agar tidak berhenti di pause) supaya sisa mod terunduh otomatis ke <Profile>\mods\. Mod yang pembuatnya minta lewat situs: tampilkan halamannya ke saya dan buka folder <Profile>\mods\ agar saya tinggal klik Download dan menaruh filenya ke sana.
+4. Salin overrides\sds_mod_tambahan.json ke <Profile>\. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Mod di "manual" (pembuatnya minta lewat situs): tampilkan "halaman" dan nama filenya ke saya dan buka folder <Profile>\mods\ agar saya tinggal klik Download dan menaruh filenya ke sana.
 5. Pastikan <Profile>\mods\ berisi The-Seven-Deadly-Sins-1.21.1-0.57.0.jar. Hapus %TEMP%\sds_fresh_install\, lalu laporkan jumlah mod yang terpasang dan apakah ada file yang gagal diunduh.
 ```
 
