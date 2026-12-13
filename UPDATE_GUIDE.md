@@ -1,4 +1,4 @@
-# Cara Pasang dan Update (mod 0.57.0)
+# Cara Pasang dan Update (mod 0.57.1)
 
 Minecraft 1.21.1, NeoForge 21.1.268. Semua pemain harus pakai versi yang sama, kalau tidak, tidak bisa gabung ke dunia.
 
@@ -173,7 +173,7 @@ Pasang baru modpack Seven Deadly Sins untuk TLauncher / CurseForge / folder manu
    - Untuk overrides\options.txt: jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, backup dulu ke options.txt.backup_sds lalu ganti/tambahkan hanya baris "key_" dari overrides\options.txt.
    - Baca modrinth.index.json, lalu untuk setiap entri di files[] yang env.client bukan "unsupported", download dari downloads[0] ke <Profile>\<path> (buat folder induk otomatis). Lewati file yang sudah ada dengan SHA-1 cocok; cek SHA-1 setiap file yang diunduh.
 4. Salin overrides\sds_mod_tambahan.json ke <Profile>\. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Mod di "manual" (pembuatnya mewajibkan unduhan lewat halaman CurseForge-nya sendiri. Buka "halaman" itu di browser, klik tombol Download di halaman itu, tunggu selesai, lalu pindahkan file bernama "nama" dari folder Downloads ke <Profile>\mods\ dan cek SHA-1 sama dengan "sha1" bila ada. Jangan cari link unduhan dari tempat lain. Jika browser tidak bisa dipakai atau tombolnya butuh login atau captcha, berhenti dan minta saya yang klik, sebutkan nama filenya.)
-5. Pastikan <Profile>\mods\ berisi The-Seven-Deadly-Sins-1.21.1-0.57.0.jar. Hapus %TEMP%\sds_fresh_install\, lalu laporkan jumlah mod yang terpasang dan apakah ada file yang gagal diunduh.
+5. Pastikan <Profile>\mods\ berisi The-Seven-Deadly-Sins-1.21.1-0.57.1.jar. Hapus %TEMP%\sds_fresh_install\, lalu laporkan jumlah mod yang terpasang dan apakah ada file yang gagal diunduh.
 ```
 
 </details>
