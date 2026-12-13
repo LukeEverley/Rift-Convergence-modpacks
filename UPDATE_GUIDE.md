@@ -6,16 +6,15 @@ Minecraft 1.21.1, NeoForge 21.1.268. Semua pemain harus pakai patch yang sama, k
 
 ### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/The-Seven-Deadly-Sins-1.21.1-0.57.0.jar)
 ### ⬇️ [Paket pendukung (config)](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/1_Client_And_Server.zip)
-### ⬇️ [Pilih paket Low PC / High PC / Server: halaman Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)
+### ⬇️ [Pilih paket Low PC / High PC: halaman Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)
 
-Release 1 berisi tiga paket Modrinth, daftar unduhan semua mod (dari Modrinth atau CurseForge, tiap mod ditandai server+client atau client-only), dan **tiga preset keybind**.
+Release 1 berisi dua paket Modrinth (Low PC dan High PC), daftar unduhan semua mod (dari Modrinth atau CurseForge, tiap mod ditandai server+client atau client-only), dan **tiga preset keybind**.
 
 ### Pilih paket
 | Paket | Untuk | Isi |
 | :--- | :--- | :--- |
 | `SDS-Low-PC.mrpack` | PC atau laptop biasa | 214 mod klien, tanpa mod visual berat (Distant Horizons, Iris, grass, kamera, suara ambient, Sodium Extra) dan tanpa shader |
 | `SDS-High-PC.mrpack` | PC kuat | 220 mod klien lengkap + shader |
-| `SDS-Server.mrpack` | Server | 171 mod server+client (tanpa mod klien-saja) |
 
 Kolom **Low PC** di [daftar unduhan](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/DAFTAR_UNDUHAN.md) menunjukkan mod mana yang ikut di Low PC. Mod utama dan config sama untuk semua paket.
 
@@ -134,12 +133,5 @@ Pasang baru modpack Seven Deadly Sins untuk TLauncher / folder manual dengan lan
 4. Set environment variable SDS_PROFILE=<Profile> lalu jalankan SDS-Lengkapi-Mod.bat (kirim Enter ke stdin agar tidak berhenti di pause) supaya sisa mod CurseForge terunduh otomatis ke <Profile>\mods\. Mod yang pembuatnya minta lewat situs: tampilkan halamannya ke saya dan buka folder <Profile>\mods\ agar saya tinggal klik Download dan menaruh filenya ke sana.
 5. Pastikan <Profile>\mods\ berisi The-Seven-Deadly-Sins-1.21.1-0.57.0.jar. Hapus %TEMP%\sds_fresh_install\, lalu laporkan jumlah mod yang terpasang dan apakah ada file yang gagal diunduh.
 ```
-
-</details>
-
-<details>
-<summary><b>Mod mana yang di server, mana yang hanya klien (klik)</b></summary>
-
-Lihat [DAFTAR_UNDUHAN.md](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/DAFTAR_UNDUHAN.md): grup **server+client** dipasang di server dan klien, grup **client-only** (visual, peta, UI) hanya di klien. Server tidak punya mod yang hanya untuk server.
 
 </details>
