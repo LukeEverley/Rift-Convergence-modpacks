@@ -1,29 +1,28 @@
-# Download & Update (Patch v21)
+# Download & Update (Patch v22, mod 0.57.0)
+
+Minecraft 1.21.1, NeoForge 21.1.268. Semua pemain harus pakai patch yang sama, kalau tidak, tidak bisa join.
 
 ## 1. Download
 
-### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.56.1/The-Seven-Deadly-Sins-1.21.1-0.56.1.jar)
-### Mod tambahan (7 file, taruh semuanya di `mods`)
-- [Apotheosis-1.21.1-8.9.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/Apotheosis-1.21.1-8.9.0.jar)
-- [apothic_category_compat-2.1.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/apothic_category_compat-2.1.0.jar)
-- [irons_apothic-2.2.8.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_apothic-2.2.8.jar)
-- [irons_jewelry-1.21.1-2.0.2.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_jewelry-1.21.1-2.0.2.jar)
-- [atlas_api-1.21.1-1.2.0.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/atlas_api-1.21.1-1.2.0.jar)
-- [spartan_weaponry_unofficial-1.2.4-1.21.1.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/spartan_weaponry_unofficial-1.2.4-1.21.1.jar)
-- [sword_soaring-21.14.2.5-mc1.21.1-neoforge-ef21.17.jar](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.54.0/sword_soaring-21.14.2.5-mc1.21.1-neoforge-ef21.17.jar) (Sword Soaring untuk Epic Fight 21.17, wajib; mod asli oleh P1nero dan Merlin204: https://modrinth.com/mod/epic-fight-sword-soaring)
+### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.57.0/The-Seven-Deadly-Sins-1.21.1-0.57.0.jar)
+### ⬇️ [Paket pendukung (config)](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.57.0/1_Client_And_Server.zip)
+### ⬇️ [Semua mod lainnya: Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)
+
+Release 1 berisi paket Modrinth (Low PC, High PC, Server), daftar unduhan semua mod (dari Modrinth atau CurseForge, tiap mod ditandai server+client atau client-only), dan **tiga preset keybind**.
 
 ## 2. Pasang
 
+**Pemain lama:** daftar mod berubah besar di patch ini. Pasang ulang sekali lewat Release 1 (bagian "Baru pertama kali main"), setelah itu update berikutnya cukup mengganti mod utama.
+
+**Sudah punya Release 1 terbaru:**
 1. **Tutup Minecraft.**
 2. Buka folder profil:
    - **Modrinth:** klik profil, titik tiga, **Open folder**.
    - **CurseForge:** klik profil, titik tiga, **Open Folder**.
    - **TLauncher:** buka `%APPDATA%\.minecraft` (atau `%APPDATA%\.minecraft\versions\<nama-profil>` kalau opsi folder terpisah aktif).
 3. Di folder `mods`, **hapus** file `The-Seven-Deadly-Sins` yang lama, lalu masukkan **Mod utama** yang baru.
-4. Unduh ketujuh **Mod tambahan** di atas dan salin ke `mods` (lewati yang sudah ada). Config tidak perlu diubah. Kalau game minta mod lain (misalnya Invincible atau mod Epic Fight lain), lengkapi lewat [Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1): impor paketnya, lalu jalankan `SDS-Lengkapi-Mod.bat`.
+4. Buka **Paket pendukung**: salin folder `config` ke profil (pilih timpa) dan mod kecil di dalamnya ke `mods`.
 5. Jalankan game.
-
-Semua pemain harus pakai patch yang sama, kalau tidak, tidak bisa join.
 
 Tidak perlu resource pack apa pun. Kalau masih ada pack Shioh yang aktif, matikan di **Options**, **Resource Packs**.
 
@@ -32,7 +31,7 @@ Tidak perlu resource pack apa pun. Kalau masih ada pack Shioh yang aktif, matika
 <details>
 <summary><b>Malas manual? Biar Antigravity yang pasang (klik)</b></summary>
 
-Tutup Minecraft, lalu salin semua teks di bawah ke Antigravity. Keybind host ikut terpasang.
+Tutup Minecraft, lalu salin semua teks di bawah ke Antigravity.
 
 ```text
 Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal lain:
@@ -42,38 +41,40 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu di mana pun, berhenti dan tanyakan folder Minecraft saya.
 2. Download ke %TEMP%\sds_patch_update\ file-file ini:
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.56.1/The-Seven-Deadly-Sins-1.21.1-0.56.1.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/Apotheosis-1.21.1-8.9.0.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/apothic_category_compat-2.1.0.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_apothic-2.2.8.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/irons_jewelry-1.21.1-2.0.2.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/atlas_api-1.21.1-1.2.0.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.53.0/spartan_weaponry_unofficial-1.2.4-1.21.1.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.54.0/sword_soaring-21.14.2.5-mc1.21.1-neoforge-ef21.17.jar
-3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (dan zylob*.jar jika ada, jangan sentuh mod .jar lain), lalu salin JAR baru ke situ. Salin juga ketujuh mod tambahan di atas ke <Profile>\mods\ (lewati yang sudah ada di situ dengan nama sama).
-4. Jangan mengubah isi config\ (patch ini tidak membawa config).
-5. Hapus %TEMP%\sds_patch_update\, pastikan tepat ada 1 file The-Seven-Deadly-Sins-*.jar di mods\, lalu laporkan hasilnya.
-6. Pasang keybind: download https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/options_preset_share.txt, salin <Profile>\options.txt menjadi options.txt.backup_keybind, lalu di <Profile>\options.txt ganti HANYA baris yang diawali "key_" dengan baris bernama sama dari file itu, dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Jika options.txt belum ada, jalankan game sekali lalu ulangi langkah ini.
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.57.0/The-Seven-Deadly-Sins-1.21.1-0.57.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.57.0/1_Client_And_Server.zip
+3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (jangan sentuh mod .jar lain), lalu salin JAR baru ke situ.
+4. Ekstrak 1_Client_And_Server.zip: salin folder config ke <Profile>\config\ (timpa), dan salin mod .jar di dalamnya ke <Profile>\mods\ bila belum ada dengan nama sama.
+5. Jika <Profile>\mods\ kekurangan mod, ambil daftar lengkap dari https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/daftar_unduhan.json (kolom download, cek sha1; hanya yang bertanda side "server+client" atau "client-only" untuk klien) dan unduh yang belum ada. Mod yang pembuatnya minta lewat situs: tampilkan halamannya ke saya, jangan dilewati diam-diam.
+6. Hapus %TEMP%\sds_patch_update\, pastikan tepat ada 1 file The-Seven-Deadly-Sins-*.jar di mods\, lalu laporkan hasilnya.
 ```
 
 </details>
 
 <details>
-<summary><b>Pasang / update keybind saja lewat Antigravity (klik)</b></summary>
+<summary><b>Pasang / update keybind (tiga pilihan, klik)</b></summary>
+
+Keybind dibagi **tiga preset**. Pilih satu sesuai gaya mainmu (satu preset per pemain):
+
+| Preset | Isi | File |
+| :--- | :--- | :--- |
+| 1. Sihir | Tombol untuk bermain dengan sihir | [options_1_sihir.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/options_1_sihir.txt) |
+| 2. TaCZ | Tombol untuk bermain dengan senjata api (TaCZ) | [options_2_tacz.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/options_2_tacz.txt) |
+| 3. Epic Fight x Sihir | Tombol Epic Fight digabung dengan sihir | [options_3_epicfight_sihir.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/options_3_epicfight_sihir.txt) |
 
 Tutup Minecraft, lalu salin teks di bawah ke Antigravity. Hanya tombol (`key_`) yang diubah; grafis, audio, dan setelan lain tetap aman.
 
 ```text
-Pasang keybind host Seven Deadly Sins ke Minecraft saya dengan langkah ini, jangan menyentuh mod, config, saves, atau setelan lain:
+Pasang keybind Seven Deadly Sins ke Minecraft saya dengan langkah ini, jangan menyentuh mod, config, saves, atau setelan lain:
 1. Cari folder profil Minecraft yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar" di lokasi ini:
    - Modrinth: %APPDATA%\ModrinthApp\profiles\*
    - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu di mana pun, berhenti dan tanyakan folder Minecraft saya.
-2. Download https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/options_preset_share.txt ke %TEMP%\sds_keybind.txt.
+2. Tanyakan saya mau preset mana: 1 (sihir), 2 (TaCZ), atau 3 (Epic Fight x sihir). Download file yang dipilih dari https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/ (options_1_sihir.txt, options_2_tacz.txt, atau options_3_epicfight_sihir.txt) ke %TEMP%\sds_keybind.txt.
 3. Cek <Profile>\options.txt. Jika belum ada, berhenti dan minta saya jalankan Minecraft sekali dulu lalu ulangi. Jika sudah ada, salin menjadi <Profile>\options.txt.backup_keybind.
 4. Di <Profile>\options.txt, ganti HANYA baris yang diawali "key_" dengan nilai dari %TEMP%\sds_keybind.txt untuk nama tombol yang sama, dan tambahkan baris "key_" dari file itu yang belum ada. Jangan mengubah baris grafis, audio, bahasa, atau baris lain.
-5. Hapus %TEMP%\sds_keybind.txt lalu laporkan jumlah tombol yang diperbarui dan ditambahkan.
+5. Hapus %TEMP%\sds_keybind.txt lalu laporkan preset yang dipasang, jumlah tombol yang diperbarui dan ditambahkan.
 ```
 
 </details>
@@ -95,10 +96,13 @@ Pasang keybind host Seven Deadly Sins ke Minecraft saya dengan langkah ini, jang
 <details>
 <summary><b>Baru pertama kali main (klik)</b></summary>
 
-Jangan ikuti langkah update di atas dulu. Setelah modpack terpasang, baru jalankan langkah update di atas supaya patch-nya yang terbaru.
+Setelah semuanya terpasang, jalankan langkah update di atas supaya patch-nya yang terbaru, lalu pasang salah satu preset keybind.
 
 ### Pakai Modrinth
 Buka [Release 1: Modpack Lengkap](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1), pilih paket Low PC atau High PC, impor `.mrpack`, lalu jalankan `SDS-Lengkapi-Mod.bat`.
+
+### Pakai CurseForge
+Pakai [daftar unduhan](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/DAFTAR_UNDUHAN.md) di Release 1: buat profil NeoForge 1.21.1, lalu taruh mod bertanda `server+client` dan `client-only` ke folder `mods`. Atau pakai prompt TLauncher di bawah (jalan juga untuk folder CurseForge).
 
 ### Pakai TLauncher (atau launcher manual)
 1. Siapkan versi **NeoForge 1.21.1** (versi `21.1.268` disarankan; aktifkan opsi *folder terpisah per versi* supaya tidak bentrok dengan mod lain, dan atur RAM minimal 6 GB). Kalau NeoForge bawaan TLauncher terlalu lama dan gagal memuat mod, pasang NeoForge `21.1.268` lewat installer resmi NeoForge ke `%APPDATA%\.minecraft`, lalu pilih versinya di TLauncher.
@@ -118,9 +122,15 @@ Pasang baru modpack Seven Deadly Sins untuk TLauncher / folder manual dengan lan
    - Salin seluruh isi overrides\config\ ke <Profile>\config\ (timpa jika sudah ada).
    - Untuk overrides\options.txt: jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, backup dulu ke options.txt.backup_sds lalu ganti/tambahkan hanya baris "key_" dari overrides\options.txt.
    - Baca modrinth.index.json, lalu untuk setiap entri di files[] yang env.client bukan "unsupported", download dari downloads[0] ke <Profile>\<path> (buat folder induk otomatis). Lewati file yang sudah ada dengan SHA-1 cocok; cek SHA-1 setiap file yang diunduh.
-4. Set environment variable SDS_PROFILE=<Profile> lalu jalankan SDS-Lengkapi-Mod.bat (kirim Enter ke stdin agar tidak berhenti di pause) supaya sisa mod CurseForge terunduh otomatis ke <Profile>\mods\.
-5. Cek apakah <Profile>\mods\cdmoveset-2.0-neoforge1.21.1.jar sudah ada. Jika belum, tampilkan link https://www.curseforge.com/minecraft/mc-mods/epic-fight-resurrection-fork/files/7927181 dan buka folder <Profile>\mods\ agar saya tinggal klik Download dan taruh 1 file itu ke sana.
-6. Pastikan <Profile>\mods\ berisi The-Seven-Deadly-Sins-1.21.1-0.45.1.jar. Hapus %TEMP%\sds_fresh_install\, lalu laporkan jumlah mod yang terpasang dan apakah ada file yang gagal diunduh.
+4. Set environment variable SDS_PROFILE=<Profile> lalu jalankan SDS-Lengkapi-Mod.bat (kirim Enter ke stdin agar tidak berhenti di pause) supaya sisa mod CurseForge terunduh otomatis ke <Profile>\mods\. Mod yang pembuatnya minta lewat situs: tampilkan halamannya ke saya dan buka folder <Profile>\mods\ agar saya tinggal klik Download dan menaruh filenya ke sana.
+5. Pastikan <Profile>\mods\ berisi The-Seven-Deadly-Sins-1.21.1-0.57.0.jar. Hapus %TEMP%\sds_fresh_install\, lalu laporkan jumlah mod yang terpasang dan apakah ada file yang gagal diunduh.
 ```
+
+</details>
+
+<details>
+<summary><b>Mod mana yang di server, mana yang hanya klien (klik)</b></summary>
+
+Lihat [DAFTAR_UNDUHAN.md](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/DAFTAR_UNDUHAN.md): grup **server+client** dipasang di server dan klien, grup **client-only** (visual, peta, UI) hanya di klien. Server tidak punya mod yang hanya untuk server.
 
 </details>
