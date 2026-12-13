@@ -103,7 +103,8 @@ Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh ha
 3. Klien: pasang semua entri dari "server_dan_client" dan "client_saja". Server: hanya "server_dan_client".
 4. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Jangan menyentuh mod lain.
 5. Untuk setiap entri di "manual" yang belum ada di <Profile>\mods\: pembuatnya meminta unduhan lewat situsnya, jadi tampilkan "halaman" dan nama filenya ke saya dan buka folder <Profile>\mods\ supaya saya tinggal klik Download dan menaruh filenya ke sana. Jangan dilewati diam-diam.
-6. Hapus %TEMP%\sds_patch_v1.json lalu laporkan mod yang terpasang dan yang gagal.
+6. Untuk setiap entri di "config": download dari "url" ke <Profile>\<ke> (buat foldernya bila belum ada, timpa jika sudah ada) dan cek SHA-1 sama dengan "sha1". File ini wajib supaya server tidak crash.
+7. Hapus %TEMP%\sds_patch_v1.json lalu laporkan mod yang terpasang dan yang gagal.
 ```
 
 </details>
