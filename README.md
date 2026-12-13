@@ -4,7 +4,8 @@ Minecraft 1.21.1, NeoForge 21.1.268.
 
 - **[Cara update](UPDATE_GUIDE.md)** (Modrinth, CurseForge, TLauncher)
 - **[Download dan isi tiap update](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases)**
-- **[Release 1: paket, daftar unduhan semua mod, dan tiga preset keybind](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)**
+- **[Release 1: paket Low PC dan High PC](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)**
+- **[Keybind: tiga preset tombol](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind)**
 
 **Pemain baru?**
 - Pakai **Modrinth**: mulai dari [Release 1: Modpack Lengkap](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1).
