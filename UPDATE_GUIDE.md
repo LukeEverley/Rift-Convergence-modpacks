@@ -90,7 +90,7 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 <details>
 <summary><b>Update Patch v1: mod tambahan (klik)</b></summary>
 
-[Update Patch v1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1) menambah 8 mod (senjata TaCZ dan pendukungnya). Isinya hanya daftar unduhan, jadi pemain yang sudah punya mod lain tidak mengunduh ulang apa pun. Tutup Minecraft, lalu salin teks di bawah ke Antigravity.
+[Update Patch v1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1) menambah 7 mod (senjata TaCZ dan pendukungnya). Isinya hanya daftar unduhan, jadi pemain yang sudah punya mod lain tidak mengunduh ulang apa pun. Immersive Ballistic sudah dicabut dari patch ini karena membuat layar hitam; jalankan prompt di bawah sekali lagi dan mod itu dihapus otomatis. Tutup Minecraft, lalu salin teks di bawah ke Antigravity.
 
 ```text
 Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh hal lain:
@@ -103,8 +103,9 @@ Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh ha
 3. Klien: pasang semua entri dari "server_dan_client" dan "client_saja". Server: hanya "server_dan_client".
 4. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Jangan menyentuh mod lain.
 5. Untuk setiap entri di "manual" yang belum ada di <Profile>\mods\: pembuatnya mewajibkan unduhan lewat halaman CurseForge-nya sendiri. Buka "halaman" itu di browser, klik tombol Download di halaman itu, tunggu selesai, lalu pindahkan file bernama "nama" dari folder Downloads ke <Profile>\mods\ dan cek SHA-1 sama dengan "sha1" bila ada. Jangan cari link unduhan dari tempat lain. Jika browser tidak bisa dipakai atau tombolnya butuh login atau captcha, berhenti dan minta saya yang klik, sebutkan nama filenya.
-6. Untuk setiap entri di "config": download dari "url" ke <Profile>\<ke> (buat foldernya bila belum ada, timpa jika sudah ada) dan cek SHA-1 sama dengan "sha1". File ini wajib supaya server tidak crash.
-7. Hapus %TEMP%\sds_patch_v1.json lalu laporkan mod yang terpasang dan yang gagal.
+6. Untuk setiap entri di "config" (jika ada): download dari "url" ke <Profile>\<ke> (buat foldernya bila belum ada, timpa jika sudah ada) dan cek SHA-1 sama dengan "sha1".
+7. Untuk setiap entri di "hapus": hapus file atau folder itu dari <Profile> bila ada (tanda * berarti semua file yang cocok, misalnya mods\immersive_ballistic-*.jar). Jangan menghapus hal lain. Ini wajib, karena mod itu membuat layar hitam dan server menolak pemain dengan daftar mod yang beda.
+8. Hapus %TEMP%\sds_patch_v1.json lalu laporkan mod yang terpasang, yang dihapus, dan yang gagal.
 ```
 
 </details>
