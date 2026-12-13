@@ -118,7 +118,7 @@ Pilih satu preset sesuai gaya mainmu dari [release Keybind](https://github.com/L
 | Preset | Isi | File |
 | :--- | :--- | :--- |
 | 1. Sihir | Tombol untuk bermain dengan sihir | [options_1_sihir.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options_1_sihir.txt) |
-| 2. TaCZ | Tombol untuk bermain dengan senjata api (TaCZ) | [options_2_tacz.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options_2_tacz.txt) |
+| 2. TaCZ | Tombol untuk bermain dengan senjata api (TaCZ), termasuk miring (lean) dengan `←` / `→` | [options_2_tacz.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options_2_tacz.txt) |
 | 3. Epic Fight x Sihir | Tombol Epic Fight digabung dengan sihir | [options_3_epicfight_sihir.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options_3_epicfight_sihir.txt) |
 
 Tutup Minecraft, lalu salin teks di bawah ke Antigravity. Hanya tombol (`key_`) yang diubah; grafis, audio, dan setelan lain tetap aman.
