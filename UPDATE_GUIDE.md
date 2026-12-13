@@ -1,12 +1,12 @@
-# Download & Update (Patch v22, mod 0.57.0)
+# Download & Update (mod 0.57.0)
 
 Minecraft 1.21.1, NeoForge 21.1.268. Semua pemain harus pakai patch yang sama, kalau tidak, tidak bisa join.
 
 ## 1. Download
 
-### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.57.0/The-Seven-Deadly-Sins-1.21.1-0.57.0.jar)
-### ⬇️ [Paket pendukung (config)](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.57.0/1_Client_And_Server.zip)
-### ⬇️ [Semua mod lainnya: Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)
+### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/The-Seven-Deadly-Sins-1.21.1-0.57.0.jar)
+### ⬇️ [Paket pendukung (config)](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/1_Client_And_Server.zip)
+### ⬇️ [Semua mod dan keybind: halaman Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)
 
 Release 1 berisi paket Modrinth (Low PC, High PC, Server), daftar unduhan semua mod (dari Modrinth atau CurseForge, tiap mod ditandai server+client atau client-only), dan **tiga preset keybind**.
 
@@ -41,8 +41,8 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu di mana pun, berhenti dan tanyakan folder Minecraft saya.
 2. Download ke %TEMP%\sds_patch_update\ file-file ini:
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.57.0/The-Seven-Deadly-Sins-1.21.1-0.57.0.jar
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/v0.57.0/1_Client_And_Server.zip
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/The-Seven-Deadly-Sins-1.21.1-0.57.0.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/1_Client_And_Server.zip
 3. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (jangan sentuh mod .jar lain), lalu salin JAR baru ke situ.
 4. Ekstrak 1_Client_And_Server.zip: salin folder config ke <Profile>\config\ (timpa), dan salin mod .jar di dalamnya ke <Profile>\mods\ bila belum ada dengan nama sama.
 5. Jika <Profile>\mods\ kekurangan mod, ambil daftar lengkap dari https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/daftar_unduhan.json (kolom download, cek sha1; hanya yang bertanda side "server+client" atau "client-only" untuk klien) dan unduh yang belum ada. Mod yang pembuatnya minta lewat situs: tampilkan halamannya ke saya, jangan dilewati diam-diam.
