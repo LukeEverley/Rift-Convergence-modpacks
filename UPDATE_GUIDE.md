@@ -20,7 +20,7 @@ Mau ganti tombol? Ada di [release Keybind](https://github.com/LukeEverley/Seven-
 **Pakai Modrinth (paling gampang):**
 1. Download paket pilihanmu dari Release 1.
 2. Di Modrinth App, pilih **Add instance**, lalu **From file**, dan pilih file `.mrpack` tadi.
-3. Tutup Minecraft, lalu salin prompt **Lengkapi mod** di bawah ke Antigravity. Dia mengunduh mod sisa yang tidak ada di Modrinth (daftarnya sudah ada di dalam paket).
+3. Tutup Minecraft, lalu jalankan prompt **Lengkapi mod** di bawah di Antigravity (mengunduh mod sisa dari CurseForge), dilanjutkan **Update Patch v1: mod tambahan** di bagian bawah.
 4. Jalankan game.
 
 <details>
@@ -48,7 +48,7 @@ Tidak perlu resource pack apa pun. Kalau masih ada pack Shioh yang aktif, matika
 
 Tutup Minecraft dulu. Ada dua cara:
 
-**Cara tercepat:** salin prompt di bawah ke Antigravity.
+**Cara tercepat:** salin prompt di bawah ke Antigravity. Jika belum memasang mod tambahan TaCZ, lanjutkan juga dengan bagian **Update Patch v1: mod tambahan** di bawahnya.
 
 <details>
 <summary><b>Prompt update untuk Antigravity (klik)</b></summary>
