@@ -6,9 +6,18 @@ Minecraft 1.21.1, NeoForge 21.1.268. Semua pemain harus pakai patch yang sama, k
 
 ### ⬇️ [Mod utama](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/The-Seven-Deadly-Sins-1.21.1-0.57.0.jar)
 ### ⬇️ [Paket pendukung (config)](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/1_Client_And_Server.zip)
-### ⬇️ [Semua mod dan keybind: halaman Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)
+### ⬇️ [Pilih paket Low PC / High PC / Server: halaman Release 1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)
 
-Release 1 berisi paket Modrinth (Low PC, High PC, Server), daftar unduhan semua mod (dari Modrinth atau CurseForge, tiap mod ditandai server+client atau client-only), dan **tiga preset keybind**.
+Release 1 berisi tiga paket Modrinth, daftar unduhan semua mod (dari Modrinth atau CurseForge, tiap mod ditandai server+client atau client-only), dan **tiga preset keybind**.
+
+### Pilih paket
+| Paket | Untuk | Isi |
+| :--- | :--- | :--- |
+| `SDS-Low-PC.mrpack` | PC atau laptop biasa | 214 mod klien, tanpa mod visual berat (Distant Horizons, Iris, grass, kamera, suara ambient, Sodium Extra) dan tanpa shader |
+| `SDS-High-PC.mrpack` | PC kuat | 220 mod klien lengkap + shader |
+| `SDS-Server.mrpack` | Server | 171 mod server+client (tanpa mod klien-saja) |
+
+Kolom **Low PC** di [daftar unduhan](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/release-1/DAFTAR_UNDUHAN.md) menunjukkan mod mana yang ikut di Low PC. Mod utama dan config sama untuk semua paket.
 
 ## 2. Pasang
 
