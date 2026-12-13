@@ -34,7 +34,7 @@ Lengkapi mod modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu, berhenti dan tanyakan folder Minecraft saya.
 2. Baca <Profile>\sds_mod_tambahan.json. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Jangan menyentuh mod lain.
-3. Untuk setiap entri di "manual" yang belum ada di <Profile>\mods\: pembuatnya meminta unduhan lewat situsnya, jadi tampilkan "halaman" dan nama filenya ke saya dan buka folder <Profile>\mods\ supaya saya tinggal klik Download dan menaruh filenya ke sana. Jangan dilewati diam-diam.
+3. Untuk setiap entri di "manual" yang belum ada di <Profile>\mods\: pembuatnya mewajibkan unduhan lewat halaman CurseForge-nya sendiri. Buka "halaman" itu di browser, klik tombol Download di halaman itu, tunggu selesai, lalu pindahkan file bernama "nama" dari folder Downloads ke <Profile>\mods\ dan cek SHA-1 sama dengan "sha1" bila ada. Jangan cari link unduhan dari tempat lain. Jika browser tidak bisa dipakai atau tombolnya butuh login atau captcha, berhenti dan minta saya yang klik, sebutkan nama filenya.
 4. Laporkan jumlah mod yang terpasang dan yang gagal.
 ```
 
@@ -67,7 +67,7 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 4. Di <Profile>\mods\ hapus HANYA file The-Seven-Deadly-Sins-*.jar lama (jangan sentuh mod .jar lain), lalu salin semua .jar dari pack\overrides\mods\ ke <Profile>\mods\.
 5. Salin isi pack\overrides\config\ ke <Profile>\config\ (timpa jika sudah ada). Jangan sentuh options.txt.
 6. Baca pack\modrinth.index.json. Untuk setiap entri di files[] yang belum ada di <Profile>\ (cek path dan SHA-1), download dari downloads[0] ke <Profile>\<path>. Lewati yang sudah ada dan cocok.
-7. Salin pack\overrides\sds_mod_tambahan.json ke <Profile>\. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Untuk setiap entri di "manual" yang belum ada: tampilkan "halaman" ke saya dan buka folder <Profile>\mods\ supaya saya yang klik Download.
+7. Salin pack\overrides\sds_mod_tambahan.json ke <Profile>\. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Untuk setiap entri di "manual" yang belum ada: pembuatnya mewajibkan unduhan lewat halaman CurseForge-nya sendiri. Buka "halaman" itu di browser, klik tombol Download di halaman itu, tunggu selesai, lalu pindahkan file bernama "nama" dari folder Downloads ke <Profile>\mods\ dan cek SHA-1 sama dengan "sha1" bila ada. Jangan cari link unduhan dari tempat lain. Jika browser tidak bisa dipakai atau tombolnya butuh login atau captcha, berhenti dan minta saya yang klik, sebutkan nama filenya.
 8. Hapus %TEMP%\sds_patch_update\, pastikan tepat ada 1 file The-Seven-Deadly-Sins-*.jar di mods\, lalu laporkan hasilnya.
 ```
 
@@ -102,7 +102,7 @@ Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh ha
 2. Tanyakan saya: ini untuk bermain (klien) atau untuk server saya? Download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/sds_patch_v1.json ke %TEMP%\sds_patch_v1.json.
 3. Klien: pasang semua entri dari "server_dan_client" dan "client_saja". Server: hanya "server_dan_client".
 4. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Jangan menyentuh mod lain.
-5. Untuk setiap entri di "manual" yang belum ada di <Profile>\mods\: pembuatnya meminta unduhan lewat situsnya, jadi tampilkan "halaman" dan nama filenya ke saya dan buka folder <Profile>\mods\ supaya saya tinggal klik Download dan menaruh filenya ke sana. Jangan dilewati diam-diam.
+5. Untuk setiap entri di "manual" yang belum ada di <Profile>\mods\: pembuatnya mewajibkan unduhan lewat halaman CurseForge-nya sendiri. Buka "halaman" itu di browser, klik tombol Download di halaman itu, tunggu selesai, lalu pindahkan file bernama "nama" dari folder Downloads ke <Profile>\mods\ dan cek SHA-1 sama dengan "sha1" bila ada. Jangan cari link unduhan dari tempat lain. Jika browser tidak bisa dipakai atau tombolnya butuh login atau captcha, berhenti dan minta saya yang klik, sebutkan nama filenya.
 6. Untuk setiap entri di "config": download dari "url" ke <Profile>\<ke> (buat foldernya bila belum ada, timpa jika sudah ada) dan cek SHA-1 sama dengan "sha1". File ini wajib supaya server tidak crash.
 7. Hapus %TEMP%\sds_patch_v1.json lalu laporkan mod yang terpasang dan yang gagal.
 ```
@@ -171,7 +171,7 @@ Pasang baru modpack Seven Deadly Sins untuk TLauncher / CurseForge / folder manu
    - Salin semua .jar dari overrides\mods\ ke <Profile>\mods\.
    - Untuk overrides\options.txt: jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, backup dulu ke options.txt.backup_sds lalu ganti/tambahkan hanya baris "key_" dari overrides\options.txt.
    - Baca modrinth.index.json, lalu untuk setiap entri di files[] yang env.client bukan "unsupported", download dari downloads[0] ke <Profile>\<path> (buat folder induk otomatis). Lewati file yang sudah ada dengan SHA-1 cocok; cek SHA-1 setiap file yang diunduh.
-4. Salin overrides\sds_mod_tambahan.json ke <Profile>\. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Mod di "manual" (pembuatnya minta lewat situs): tampilkan "halaman" dan nama filenya ke saya dan buka folder <Profile>\mods\ agar saya tinggal klik Download dan menaruh filenya ke sana.
+4. Salin overrides\sds_mod_tambahan.json ke <Profile>\. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Mod di "manual" (pembuatnya mewajibkan unduhan lewat halaman CurseForge-nya sendiri. Buka "halaman" itu di browser, klik tombol Download di halaman itu, tunggu selesai, lalu pindahkan file bernama "nama" dari folder Downloads ke <Profile>\mods\ dan cek SHA-1 sama dengan "sha1" bila ada. Jangan cari link unduhan dari tempat lain. Jika browser tidak bisa dipakai atau tombolnya butuh login atau captcha, berhenti dan minta saya yang klik, sebutkan nama filenya.)
 5. Pastikan <Profile>\mods\ berisi The-Seven-Deadly-Sins-1.21.1-0.57.0.jar. Hapus %TEMP%\sds_fresh_install\, lalu laporkan jumlah mod yang terpasang dan apakah ada file yang gagal diunduh.
 ```
 
