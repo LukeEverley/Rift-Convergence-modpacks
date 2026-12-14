@@ -1,6 +1,6 @@
 # The Seven Deadly Sins Modpack
 
-**Minecraft 1.21.1** | **NeoForge 21.1.268** | **Mod 0.57.2**
+**Minecraft 1.21.1** | **NeoForge 21.1.268** | **Mod 0.57.3**
 
 Semua pemain harus memakai versi yang sama supaya bisa gabung ke server. Tutup Minecraft dulu sebelum menjalankan perintah Antigravity di bawah.
 
