@@ -88,9 +88,9 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 ---
 
 <details>
-<summary><b>Update Patch v1: mod tambahan (klik)</b></summary>
+<summary><b>Update Patch v1: mod SDS terbaru + Esoteric Spell + Legendary Inventory (klik)</b></summary>
 
-[Update Patch v1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1) menambah 7 mod (senjata TaCZ dan pendukungnya). Isinya hanya daftar unduhan, jadi pemain yang sudah punya mod lain tidak mengunduh ulang apa pun. Immersive Ballistic sudah dicabut dari patch ini karena membuat layar hitam; jalankan prompt di bawah sekali lagi dan mod itu dihapus otomatis. Tutup Minecraft, lalu salin teks di bawah ke Antigravity.
+[Update Patch v1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1) memperbarui mod SDS (`0.57.1` terbaru), menambah `esoteric_spell-1.3.55.jar` dan `legendaryinventory-neoforge-1.21.1-1.2.13.jar`, serta **menghapus otomatis `InventoryProfilesNext`** bila ada di folder `mods`. Tutup Minecraft, lalu salin teks di bawah ke Antigravity.
 
 ```text
 Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh hal lain:
@@ -99,27 +99,25 @@ Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh ha
    - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu, berhenti dan tanyakan folder Minecraft saya.
-2. Tanyakan saya: ini untuk bermain (klien) atau untuk server saya? Download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/sds_patch_v1.json ke %TEMP%\sds_patch_v1.json.
-3. Klien: pasang semua entri dari "server_dan_client" dan "client_saja". Server: hanya "server_dan_client".
-4. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Jangan menyentuh mod lain.
-5. Untuk setiap entri di "manual" yang belum ada di <Profile>\mods\: pembuatnya mewajibkan unduhan lewat halaman CurseForge-nya sendiri. Buka "halaman" itu di browser, klik tombol Download di halaman itu, tunggu selesai, lalu pindahkan file bernama "nama" dari folder Downloads ke <Profile>\mods\ dan cek SHA-1 sama dengan "sha1" bila ada. Jangan cari link unduhan dari tempat lain. Jika browser tidak bisa dipakai atau tombolnya butuh login atau captcha, berhenti dan minta saya yang klik, sebutkan nama filenya.
-6. Untuk setiap entri di "config" (jika ada): download dari "url" ke <Profile>\<ke> (buat foldernya bila belum ada, timpa jika sudah ada) dan cek SHA-1 sama dengan "sha1".
-7. Untuk setiap entri di "hapus": hapus file atau folder itu dari <Profile> bila ada (tanda * berarti semua file yang cocok, misalnya mods\immersive_ballistic-*.jar). Jangan menghapus hal lain. Ini wajib, karena mod itu membuat layar hitam dan server menolak pemain dengan daftar mod yang beda.
-8. Hapus %TEMP%\sds_patch_v1.json lalu laporkan mod yang terpasang, yang dihapus, dan yang gagal.
+2. Tanyakan saya: ini untuk bermain (klien) atau untuk server saya?
+3. Hapus file lama di <Profile>\mods\ bila ada:
+   - The-Seven-Deadly-Sins-*.jar (yang lama)
+   - InventoryProfilesNext*.jar
+   - immersive_ballistic-*.jar
+4. Download dan simpan ke <Profile>\mods\ (timpa jika sudah ada):
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/The-Seven-Deadly-Sins-1.21.1-0.57.1.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/esoteric_spell-1.3.55.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/legendaryinventory-neoforge-1.21.1-1.2.13.jar
+5. Download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/sds_patch_v1.json ke %TEMP%\sds_patch_v1.json. Klien: pasang semua entri dari "server_dan_client" dan "client_saja". Server: hanya "server_dan_client". Untuk setiap entri di "mods": jika belum ada atau SHA-1 beda, download dari "url" ke <Profile>\mods\<nama>. Untuk "manual": buka "halaman" di browser, klik Download, pindahkan ke <Profile>\mods\. Untuk "config": download ke <Profile>\<ke>. Untuk "hapus": hapus file/folder yang cocok bila ada.
+6. Hapus %TEMP%\sds_patch_v1.json lalu laporkan mod yang terpasang, yang dihapus (termasuk InventoryProfilesNext), dan yang gagal.
 ```
 
 </details>
 
 <details>
-<summary><b>Ganti keybind (tiga pilihan, klik)</b></summary>
+<summary><b>Ganti keybind (1 preset rapi, klik)</b></summary>
 
-Pilih satu preset sesuai gaya mainmu dari [release Keybind](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind):
-
-| Preset | Isi | File |
-| :--- | :--- | :--- |
-| 1. Sihir | Tombol untuk bermain dengan sihir | [options_1_sihir.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options_1_sihir.txt) |
-| 2. TaCZ | Tombol untuk bermain dengan senjata api (TaCZ), termasuk miring (lean) dengan `←` / `→` | [options_2_tacz.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options_2_tacz.txt) |
-| 3. Epic Fight x Sihir | Tombol Epic Fight digabung dengan sihir | [options_3_epicfight_sihir.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options_3_epicfight_sihir.txt) |
+Sekarang hanya ada **1 preset keybind rapi** (bebas konflik combat, TaCZ, Epic Fight, dan sihir) di [release Keybind](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind): [options.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options.txt).
 
 Tutup Minecraft, lalu salin teks di bawah ke Antigravity. Hanya tombol (`key_`) yang diubah; grafis, audio, dan setelan lain tetap aman.
 
@@ -130,10 +128,10 @@ Pasang keybind Seven Deadly Sins ke Minecraft saya dengan langkah ini, jangan me
    - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu di mana pun, berhenti dan tanyakan folder Minecraft saya.
-2. Tanyakan saya mau preset mana: 1 (sihir), 2 (TaCZ), atau 3 (Epic Fight x sihir). Download file yang dipilih dari https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/ (options_1_sihir.txt, options_2_tacz.txt, atau options_3_epicfight_sihir.txt) ke %TEMP%\sds_keybind.txt.
+2. Download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options.txt ke %TEMP%\sds_keybind.txt.
 3. Cek <Profile>\options.txt. Jika belum ada, berhenti dan minta saya jalankan Minecraft sekali dulu lalu ulangi. Jika sudah ada, salin menjadi <Profile>\options.txt.backup_keybind.
 4. Di <Profile>\options.txt, ganti HANYA baris yang diawali "key_" dengan nilai dari %TEMP%\sds_keybind.txt untuk nama tombol yang sama, dan tambahkan baris "key_" dari file itu yang belum ada. Jangan mengubah baris grafis, audio, bahasa, atau baris lain.
-5. Hapus %TEMP%\sds_keybind.txt lalu laporkan preset yang dipasang, jumlah tombol yang diperbarui dan ditambahkan.
+5. Hapus %TEMP%\sds_keybind.txt lalu laporkan jumlah tombol yang diperbarui dan ditambahkan.
 ```
 
 </details>
@@ -144,10 +142,12 @@ Pasang keybind Seven Deadly Sins ke Minecraft saya dengan langkah ini, jangan me
 | Aksi | Tombol |
 | :--- | :--- |
 | Battle Mode | `\` |
-| Roda stance dan pilih ultimate | tahan `R` |
-| Skill / Ultimate / Sihir | `Z` / `X` / `C` |
-| Dodge / Sneak | `Left Alt` / `Tab` |
-| Grimoire / Menu | `G` / `K` |
+| Roda stance / Reload TaCZ | tahan `R` / tekan `R` |
+| Spells / Ultimate / Utility | `Z` / `X` / `C` |
+| Awakening / Unseal Blood | `Sneak + X` |
+| Dodge / Weapon Innate Skill | `Left Alt` / `V` |
+| Skill Tree / Master Menu | `K` / `P` |
+| Spell Wheel / Spell Book Cast | `O` / `Mouse 4` |
 | Tandai tujuan | `N` di peta, `Tab+N` di dunia |
 
 </details>
