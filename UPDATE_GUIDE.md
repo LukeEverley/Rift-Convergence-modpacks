@@ -147,7 +147,8 @@ Pasang keybind Seven Deadly Sins ke Minecraft saya dengan langkah ini, jangan me
 | Awakening / Unseal Blood | `Sneak + X` |
 | Dodge / Weapon Innate Skill | `Left Alt` / `V` |
 | Skill Tree / Master Menu | `K` / `P` |
-| Spell Wheel / Spell Book Cast | `O` / `Mouse 4` |
+| Spell Book Cast | `Mouse 4` |
+| Grimoire | `G` |
 | Tandai tujuan | `N` di peta, `Tab+N` di dunia |
 
 </details>
