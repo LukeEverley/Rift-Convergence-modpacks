@@ -16,14 +16,14 @@ Semua pemain harus memakai versi yang sama supaya bisa gabung ke server. Tutup M
 3. Salin 1 baris ini ke **Antigravity** untuk melengkapi mod CurseForge dan mod tambahan Patch v1:
 
 ```text
-Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Prompt Lengkapi mod" diikuti "Update Patch v1: mod tambahan".
+Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Prompt Lengkapi mod" diikuti "Update Patch v1".
 ```
 
 ### Pakai CurseForge atau TLauncher (atau launcher manual)
 Siapkan profil **NeoForge 1.21.1 (21.1.268)** dengan RAM minimal 6 GB, lalu salin 1 baris ini ke **Antigravity**:
 
 ```text
-Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Baru pertama kali main: CurseForge atau TLauncher" diikuti "Update Patch v1: mod tambahan".
+Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Baru pertama kali main: CurseForge atau TLauncher" diikuti "Update Patch v1".
 ```
 
 ---
@@ -33,14 +33,14 @@ Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/ma
 Berlaku untuk **Modrinth, CurseForge, dan TLauncher**. Salin 1 baris ini ke **Antigravity**:
 
 ```text
-Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Prompt update untuk Antigravity" diikuti "Update Patch v1: mod tambahan".
+Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Prompt update untuk Antigravity" diikuti "Update Patch v1".
 ```
 
 ---
 
 ## 3. Opsional: Ganti keybind
 
-Tersedia 3 preset tombol (Sihir, TaCZ, atau Epic Fight x Sihir). Hanya baris `key_` di `options.txt` yang diubah; grafis dan audio tetap aman. Salin 1 baris ini ke **Antigravity**:
+Tersedia **1 preset keybind rapi** (bebas konflik combat, TaCZ, Epic Fight, dan sihir). Hanya baris `key_` di `options.txt` yang diubah; grafis dan audio tetap aman. Salin 1 baris ini ke **Antigravity**:
 
 ```text
 Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Ganti keybind".
@@ -51,8 +51,8 @@ Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/ma
 ## Tautan cepat
 - **[Panduan lengkap & cara manual (`UPDATE_GUIDE.md`)](UPDATE_GUIDE.md)**
 - **[Release 1: Paket Low PC & High PC](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)**
-- **[Update Patch v1: Mod tambahan (TaCZ & pendukung)](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1)**
-- **[Keybind: Tiga preset tombol](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind)**
+- **[Update Patch v1: Mod SDS terbaru, Esoteric Spell & Legendary Inventory](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1)**
+- **[Keybind: 1 preset tombol rapi (`options.txt`)](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind)**
 
 ---
 
