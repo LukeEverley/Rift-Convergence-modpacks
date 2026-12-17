@@ -20,7 +20,7 @@ Mau ganti tombol? Ada di [release Keybind](https://github.com/LukeEverley/Seven-
 **Pakai Modrinth (paling gampang):**
 1. Download paket pilihanmu dari Release 1.
 2. Di Modrinth App, pilih **Add instance**, lalu **From file**, dan pilih file `.mrpack` tadi.
-3. Tutup Minecraft, lalu jalankan prompt **Lengkapi mod** di bawah di Antigravity (mengunduh mod sisa dari CurseForge), dilanjutkan **Update Patch v1: mod tambahan** di bagian bawah.
+3. Tutup Minecraft, lalu jalankan prompt **Lengkapi mod** di bawah di Antigravity (mengunduh mod sisa dari CurseForge), dilanjutkan **Update Patch v2** di bagian bawah.
 4. Jalankan game.
 
 <details>
@@ -48,7 +48,29 @@ Tidak perlu resource pack apa pun. Kalau masih ada pack Shioh yang aktif, matika
 
 Tutup Minecraft dulu. Ada dua cara:
 
-**Cara tercepat:** salin prompt di bawah ke Antigravity. Jika belum memasang mod tambahan Patch v1, lanjutkan juga dengan bagian **Update Patch v1** di bawahnya.
+**Cara tercepat (sudah punya modpack atau Patch v1):** langsung jalankan bagian **Update Patch v2** di bawah — hanya mengunduh file yang belum ada atau beda versi (SHA-1) dan otomatis memasang keybind terbaru. Jika ingin menyamakan ulang seluruh config & mod dari `.mrpack`, jalankan juga **Prompt update lengkap** di bawahnya.
+
+<details>
+<summary><b>Update Patch v2: Mod 0.58.3 + NightFall + Spell Bullet + Keybind otomatis (klik)</b></summary>
+
+[Update Patch v2](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v2) adalah update terbaru untuk pemain yang sudah punya modpack atau Patch v1. File yang sudah ada dengan SHA-1 cocok otomatis dilewati, mod lama (`The-Seven-Deadly-Sins` lama dan `InventoryProfilesNext`) dihapus otomatis, dan keybind terbaru ikut terpasang otomatis tanpa mengubah grafis/audio. Tutup Minecraft dulu, lalu salin teks di bawah ke Antigravity.
+
+```text
+Pasang Update Patch v2 Seven Deadly Sins dengan langkah ini, jangan menyentuh hal lain:
+1. Cari folder profil Minecraft yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar" di lokasi ini:
+   - Modrinth: %APPDATA%\ModrinthApp\profiles\*
+   - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
+   - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
+   Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu, berhenti dan tanyakan folder Minecraft saya.
+2. Tanyakan saya: ini untuk bermain (klien) atau untuk server saya?
+3. Download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v2/sds_patch_v2.json ke %TEMP%\sds_patch_v2.json.
+4. Di <Profile>\mods\, hapus file The-Seven-Deadly-Sins-*.jar lain selain The-Seven-Deadly-Sins-1.21.1-0.58.3.jar, dan hapus semua file yang cocok dengan pola di "hapus" pada sds_patch_v2.json bila ada.
+5. Dari sds_patch_v2.json, ambil semua entri "mods" di "server_dan_client" (untuk klien, tambahkan juga "client_saja"). Untuk setiap entri: jika <Profile>\mods\<nama> belum ada ATAU SHA-1-nya beda dari "sha1", download dari "url" ke <Profile>\mods\<nama> dan verifikasi SHA-1 cocok. Lewati otomatis file yang sudah ada dan SHA-1-nya sudah cocok (jangan tanya ulang).
+6. Khusus klien (lewati untuk server): pasang keybind terbaru otomatis. Download "keybind_url" (https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options.txt) ke %TEMP%\sds_keybind.txt. Jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, salin dulu sebagai <Profile>\options.txt.backup_keybind, lalu ganti HANYA baris yang diawali "key_" dengan nilai dari %TEMP%\sds_keybind.txt untuk nama tombol yang sama dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris grafis, audio, bahasa, atau baris lain. Hapus %TEMP%\sds_keybind.txt.
+7. Hapus %TEMP%\sds_patch_v2.json lalu laporkan: mod yang diunduh, mod yang dilewati (sudah cocok), file yang dihapus, dan jumlah tombol keybind yang diperbarui/ditambahkan.
+```
+
+</details>
 
 <details>
 <summary><b>Prompt update untuk Antigravity (klik)</b></summary>
