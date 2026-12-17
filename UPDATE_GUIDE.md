@@ -1,4 +1,4 @@
-# Cara Pasang dan Update (mod 0.58.2)
+# Cara Pasang dan Update (mod 0.58.3)
 
 Minecraft 1.21.1, NeoForge 21.1.268. Semua pemain harus pakai versi yang sama, kalau tidak, tidak bisa gabung ke dunia.
 
@@ -90,7 +90,7 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 <details>
 <summary><b>Update Patch v1: mod SDS terbaru + Esoteric Spell + Legendary Inventory (klik)</b></summary>
 
-[Update Patch v1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1) memperbarui mod SDS (`0.58.2` terbaru), menambah `esoteric_spell-1.3.55.jar`, `irons_spell_bullet-1.0.9.jar`, `legendaryinventory-neoforge-1.21.1-1.2.13.jar`, dan Iron's Arms 'n Artifice (lewat daftar unduhan), serta **menghapus otomatis `InventoryProfilesNext`** bila ada di folder `mods`. Tutup Minecraft, lalu salin teks di bawah ke Antigravity.
+[Update Patch v1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1) memperbarui mod SDS (`0.58.3` terbaru), menambah `esoteric_spell-1.3.55.jar`, `irons_spell_bullet-1.0.9.jar`, `legendaryinventory-neoforge-1.21.1-1.2.13.jar`, dan Iron's Arms 'n Artifice (lewat daftar unduhan), serta **menghapus otomatis `InventoryProfilesNext`** bila ada di folder `mods`. Tutup Minecraft, lalu salin teks di bawah ke Antigravity.
 
 ```text
 Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh hal lain:
@@ -105,12 +105,13 @@ Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh ha
    - InventoryProfilesNext*.jar
    - immersive_ballistic-*.jar
 4. Download dan simpan ke <Profile>\mods\ (timpa jika sudah ada):
-   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/The-Seven-Deadly-Sins-1.21.1-0.58.2.jar
+   - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/The-Seven-Deadly-Sins-1.21.1-0.58.3.jar
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/esoteric_spell-1.3.55.jar
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/irons_spell_bullet-1.0.9.jar
    - https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/legendaryinventory-neoforge-1.21.1-1.2.13.jar
 5. Download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v1/sds_patch_v1.json ke %TEMP%\sds_patch_v1.json. Klien: pasang semua entri dari "server_dan_client" dan "client_saja". Server: hanya "server_dan_client". Untuk setiap entri di "mods": jika belum ada atau SHA-1 beda, download dari "url" ke <Profile>\mods\<nama>. Untuk "manual": buka "halaman" di browser, klik Download, pindahkan ke <Profile>\mods\. Untuk "config": download ke <Profile>\<ke>. Untuk "hapus": hapus file/folder yang cocok bila ada.
-6. Hapus %TEMP%\sds_patch_v1.json lalu laporkan mod yang terpasang, yang dihapus (termasuk InventoryProfilesNext), dan yang gagal.
+6. Khusus klien (lewati untuk server): pasang keybind terbaru. Tutup Minecraft dulu. Download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options.txt ke %TEMP%\sds_keybind.txt. Jika <Profile>\options.txt belum ada, lewati langkah ini dan beri tahu saya untuk menjalankan Minecraft sekali lalu mengulang. Jika ada, salin menjadi <Profile>\options.txt.backup_keybind, lalu ganti HANYA baris yang diawali "key_" dengan nilai dari file itu untuk nama tombol yang sama dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris grafis, audio, bahasa, atau baris lain. Hapus %TEMP%\sds_keybind.txt.
+7. Hapus %TEMP%\sds_patch_v1.json lalu laporkan mod yang terpasang, yang dihapus (termasuk InventoryProfilesNext), yang gagal, dan jumlah tombol keybind yang diperbarui dan ditambahkan.
 ```
 
 </details>
@@ -176,7 +177,7 @@ Pasang baru modpack Seven Deadly Sins untuk TLauncher / CurseForge / folder manu
    - Untuk overrides\options.txt: jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, backup dulu ke options.txt.backup_sds lalu ganti/tambahkan hanya baris "key_" dari overrides\options.txt.
    - Baca modrinth.index.json, lalu untuk setiap entri di files[] yang env.client bukan "unsupported", download dari downloads[0] ke <Profile>\<path> (buat folder induk otomatis). Lewati file yang sudah ada dengan SHA-1 cocok; cek SHA-1 setiap file yang diunduh.
 4. Salin overrides\sds_mod_tambahan.json ke <Profile>\. Untuk setiap entri di "mods": jika <Profile>\mods\<nama> belum ada atau SHA-1-nya beda, download dari "url" ke <Profile>\mods\<nama> dan cek SHA-1 sama dengan "sha1". Mod di "manual" (pembuatnya mewajibkan unduhan lewat halaman CurseForge-nya sendiri. Buka "halaman" itu di browser, klik tombol Download di halaman itu, tunggu selesai, lalu pindahkan file bernama "nama" dari folder Downloads ke <Profile>\mods\ dan cek SHA-1 sama dengan "sha1" bila ada. Jangan cari link unduhan dari tempat lain. Jika browser tidak bisa dipakai atau tombolnya butuh login atau captcha, berhenti dan minta saya yang klik, sebutkan nama filenya.)
-5. Pastikan <Profile>\mods\ berisi The-Seven-Deadly-Sins-1.21.1-0.58.2.jar. Hapus %TEMP%\sds_fresh_install\, lalu laporkan jumlah mod yang terpasang dan apakah ada file yang gagal diunduh.
+5. Pastikan <Profile>\mods\ berisi The-Seven-Deadly-Sins-1.21.1-0.58.3.jar. Hapus %TEMP%\sds_fresh_install\, lalu laporkan jumlah mod yang terpasang dan apakah ada file yang gagal diunduh.
 ```
 
 </details>
