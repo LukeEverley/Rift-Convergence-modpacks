@@ -48,7 +48,7 @@ Tidak perlu resource pack apa pun. Kalau masih ada pack Shioh yang aktif, matika
 
 Tutup Minecraft dulu. Ada dua cara:
 
-**Cara tercepat:** salin prompt di bawah ke Antigravity. Jika belum memasang mod tambahan TaCZ, lanjutkan juga dengan bagian **Update Patch v1: mod tambahan** di bawahnya.
+**Cara tercepat:** salin prompt di bawah ke Antigravity. Jika belum memasang mod tambahan Patch v1, lanjutkan juga dengan bagian **Update Patch v1** di bawahnya.
 
 <details>
 <summary><b>Prompt update untuk Antigravity (klik)</b></summary>
@@ -88,9 +88,9 @@ Update modpack Seven Deadly Sins saya dengan langkah ini, jangan menyentuh hal l
 ---
 
 <details>
-<summary><b>Update Patch v1: mod SDS terbaru + Esoteric Spell + Legendary Inventory (klik)</b></summary>
+<summary><b>Update Patch v1: mod SDS 0.58.3 + NightFall + Esoteric Spell + Spell Bullet + Legendary Inventory (klik)</b></summary>
 
-[Update Patch v1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1) memperbarui mod SDS (`0.58.3` terbaru), menambah `esoteric_spell-1.3.55.jar`, `irons_spell_bullet-1.0.9.jar`, `legendaryinventory-neoforge-1.21.1-1.2.13.jar`, dan Iron's Arms 'n Artifice (lewat daftar unduhan), serta **menghapus otomatis `InventoryProfilesNext`** bila ada di folder `mods`. Tutup Minecraft, lalu salin teks di bawah ke Antigravity.
+[Update Patch v1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1) memperbarui mod SDS (`0.58.3` terbaru), menambah `NightFall`, `esoteric_spell-1.3.55.jar`, `irons_spell_bullet-1.0.9.jar`, `legendaryinventory-neoforge-1.21.1-1.2.13.jar`, `ShoulderSurfing`, dan Iron's Arms 'n Artifice (lewat daftar unduhan), serta **menghapus otomatis `InventoryProfilesNext`** bila ada di folder `mods`. Tutup Minecraft, lalu salin teks di bawah ke Antigravity.
 
 ```text
 Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh hal lain:
@@ -119,7 +119,7 @@ Pasang Update Patch v1 Seven Deadly Sins dengan langkah ini, jangan menyentuh ha
 <details>
 <summary><b>Ganti keybind (1 preset rapi, klik)</b></summary>
 
-Sekarang hanya ada **1 preset keybind rapi** (bebas konflik combat, TaCZ, Epic Fight, dan sihir) di [release Keybind](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind): [options.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options.txt).
+Sekarang hanya ada **1 preset keybind rapi** (bebas konflik combat, Epic Fight, senjata, dan sihir) di [release Keybind](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind): [options.txt](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options.txt).
 
 Tutup Minecraft, lalu salin teks di bawah ke Antigravity. Hanya tombol (`key_`) yang diubah; grafis, audio, dan setelan lain tetap aman.
 
@@ -144,7 +144,7 @@ Pasang keybind Seven Deadly Sins ke Minecraft saya dengan langkah ini, jangan me
 | Aksi | Tombol |
 | :--- | :--- |
 | Battle Mode | `\` |
-| Roda stance / Reload TaCZ | tahan `R` / tekan `R` |
+| Roda stance / Reload senjata | tahan `R` / tekan `R` |
 | Spells / Ultimate / Utility | `Z` / `X` / `C` |
 | Awakening / Unseal Blood | `Sneak + X` |
 | Dodge / Weapon Innate Skill | `Left Alt` / `V` |

@@ -40,7 +40,7 @@ Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/ma
 
 ## 3. Opsional: Ganti keybind
 
-Tersedia **1 preset keybind rapi** (bebas konflik combat, TaCZ, Epic Fight, dan sihir). Hanya baris `key_` di `options.txt` yang diubah; grafis dan audio tetap aman. Salin 1 baris ini ke **Antigravity**:
+Tersedia **1 preset keybind rapi** (bebas konflik combat, Epic Fight, senjata, dan sihir). Hanya baris `key_` di `options.txt` yang diubah; grafis dan audio tetap aman. Salin 1 baris ini ke **Antigravity**:
 
 ```text
 Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Ganti keybind".
@@ -51,7 +51,7 @@ Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/ma
 ## Tautan cepat
 - **[Panduan lengkap & cara manual (`UPDATE_GUIDE.md`)](UPDATE_GUIDE.md)**
 - **[Release 1: Paket Low PC & High PC](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)**
-- **[Update Patch v1: Mod SDS terbaru, Esoteric Spell & Legendary Inventory](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1)**
+- **[Update Patch v1: Mod SDS 0.58.3, NightFall, Esoteric Spell, Spell Bullet & Legendary Inventory](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v1)**
 - **[Keybind: 1 preset tombol rapi (`options.txt`)](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind)**
 
 ---
