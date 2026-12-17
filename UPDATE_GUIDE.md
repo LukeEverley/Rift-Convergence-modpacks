@@ -20,7 +20,7 @@ Mau ganti tombol? Ada di [release Keybind](https://github.com/LukeEverley/Seven-
 **Pakai Modrinth (paling gampang):**
 1. Download paket pilihanmu dari Release 1.
 2. Di Modrinth App, pilih **Add instance**, lalu **From file**, dan pilih file `.mrpack` tadi.
-3. Tutup Minecraft, lalu jalankan prompt **Lengkapi mod** di bawah di Antigravity (mengunduh mod sisa dari CurseForge), dilanjutkan **Update Patch v2** di bagian bawah.
+3. Tutup Minecraft, lalu jalankan prompt **Lengkapi mod** di bawah di Antigravity (mengunduh mod sisa dari CurseForge), dilanjutkan **Update Patch v3** di bagian bawah.
 4. Jalankan game.
 
 <details>
@@ -48,7 +48,33 @@ Tidak perlu resource pack apa pun. Kalau masih ada pack Shioh yang aktif, matika
 
 Tutup Minecraft dulu. Ada dua cara:
 
-**Cara tercepat (sudah punya modpack atau Patch v1):** langsung jalankan bagian **Update Patch v2** di bawah — hanya mengunduh file yang belum ada atau beda versi (SHA-1) dan otomatis memasang keybind terbaru. Jika ingin menyamakan ulang seluruh config & mod dari `.mrpack`, jalankan juga **Prompt update lengkap** di bawahnya.
+**Cara tercepat (sudah punya modpack, Patch v1, atau Patch v2):** langsung jalankan bagian **Update Patch v3** di bawah — otomatis menghapus 19 mod lama/berat, mengunduh file yang belum ada atau beda SHA-1 (termasuk SDS 0.58.3 terbaru & `InventoryProfilesNext`), memasang keybind terbaru, dan **memindai kecocokan mod dengan server** (mengecualikan mod client-only).
+
+<details>
+<summary><b>Update Patch v3: Mod 0.58.3 + Diet 19 Mod + InventoryProfilesNext + Keybind + Scan Server (klik)</b></summary>
+
+[Update Patch v3](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v3) adalah update terbaru: memperbarui mod SDS (`0.58.3` terbaru), menghapus otomatis 19 mod lama/berat (termasuk `gtbcs_geomancy_plus`, `legendaryinventory`, 8 mod `mcw-*`, `naturalist`, `faunaengine`, `bountiful`, `zombieawareness`, `awakenedmobs`, `starterkit`, `immersive_melodies`), memasang `InventoryProfilesNext` + `libIPN`, menyelaraskan keybind, serta memindai apakah seluruh mod wajib server sudah cocok. Tutup Minecraft dulu, lalu salin teks di bawah ke Antigravity.
+
+```text
+Pasang Update Patch v3 Seven Deadly Sins dengan langkah ini, jangan menyentuh hal lain:
+1. Cari folder profil Minecraft yang punya mods\ berisi file "The-Seven-Deadly-Sins-*.jar" di lokasi ini:
+   - Modrinth: %APPDATA%\ModrinthApp\profiles\*
+   - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
+   - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
+   Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu, berhenti dan tanyakan folder Minecraft saya.
+2. Tanyakan saya: ini untuk bermain (klien) atau untuk server saya?
+3. Download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/patch-v3/sds_patch_v3.json ke %TEMP%\sds_patch_v3.json.
+4. Di <Profile>\mods\, hapus file The-Seven-Deadly-Sins-*.jar lain selain The-Seven-Deadly-Sins-1.21.1-0.58.3.jar, dan hapus semua file yang cocok dengan pola di daftar "hapus" pada sds_patch_v3.json (19 mod yang dipensiunkan + immersive_ballistic) bila ada.
+5. Dari sds_patch_v3.json, ambil semua entri "mods" di "server_dan_client" (untuk klien, tambahkan juga "client_saja"). Untuk setiap entri: jika <Profile>\mods\<nama> belum ada ATAU SHA-1-nya beda dari "sha1", download dari "url" ke <Profile>\mods\<nama> dan verifikasi SHA-1 cocok. Lewati otomatis file yang sudah ada dan SHA-1-nya sudah cocok (jangan tanya ulang).
+6. Khusus klien (lewati untuk server): pasang keybind terbaru otomatis. Download "keybind_url" (https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/keybind/options.txt) ke %TEMP%\sds_keybind.txt. Jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, salin dulu sebagai <Profile>\options.txt.backup_keybind, lalu ganti HANYA baris yang diawali "key_" dengan nilai dari %TEMP%\sds_keybind.txt untuk nama tombol yang sama dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris grafis, audio, bahasa, atau baris lain. Hapus %TEMP%\sds_keybind.txt.
+7. Scan kecocokan mod dengan server (abaikan mod client-only yang ada di "client_only_excluded"): bandingkan daftar .jar di <Profile>\mods\ dengan daftar "server_expected_mods" di sds_patch_v3.json. Laporkan secara jelas:
+   - Apakah semua 162 mod wajib server sudah ada dan sama persis namanya;
+   - Jika ada mod wajib server yang KURANG, sebutkan nama filenya;
+   - Jika ada mod EXTRA non-client-only (di luar "server_expected_mods" dan di luar "client_only_excluded"), sebutkan nama filenya supaya bisa dicek.
+8. Hapus %TEMP%\sds_patch_v3.json lalu laporkan: mod yang diunduh, mod yang dilewati (sudah cocok), mod yang dihapus, jumlah tombol keybind yang diperbarui/ditambahkan, dan hasil scan kecocokan mod dengan server.
+```
+
+</details>
 
 <details>
 <summary><b>Update Patch v2: Mod 0.58.3 + NightFall + Spell Bullet + Keybind otomatis (klik)</b></summary>

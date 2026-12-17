@@ -13,27 +13,27 @@ Semua pemain harus memakai versi yang sama supaya bisa gabung ke server. Tutup M
    - `SDS-Low-PC.mrpack` — PC/laptop biasa, tanpa shader dan efek berat.
    - `SDS-High-PC.mrpack` — PC kuat, lengkap dengan shader.
 2. Di Modrinth App, pilih **Add instance** → **From file**, lalu pilih file `.mrpack` tadi.
-3. Salin 1 baris ini ke **Antigravity** untuk melengkapi mod CurseForge, Patch v2, dan keybind terbaru:
+3. Salin 1 baris ini ke **Antigravity** untuk melengkapi mod CurseForge, Patch v3, dan keybind terbaru:
 
 ```text
-Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Prompt Lengkapi mod" diikuti "Update Patch v2".
+Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Prompt Lengkapi mod" diikuti "Update Patch v3".
 ```
 
 ### Pakai CurseForge atau TLauncher (atau launcher manual)
 Siapkan profil **NeoForge 1.21.1 (21.1.268)** dengan RAM minimal 6 GB, lalu salin 1 baris ini ke **Antigravity**:
 
 ```text
-Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Baru pertama kali main: CurseForge atau TLauncher" diikuti "Update Patch v2".
+Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Baru pertama kali main: CurseForge atau TLauncher" diikuti "Update Patch v3".
 ```
 
 ---
 
-## 2. Sudah punya modpack (mau update ke Patch v2)?
+## 2. Sudah punya modpack (mau update ke Patch v3)?
 
-Berlaku untuk **Modrinth, CurseForge, dan TLauncher** (termasuk yang sebelumnya sudah pasang Patch v1 — file yang sudah cocok otomatis dilewati, dan keybind terbaru ikut terpasang otomatis). Salin 1 baris ini ke **Antigravity**:
+Berlaku untuk **Modrinth, CurseForge, dan TLauncher** (otomatis hapus 19 mod lama/berat, pasang SDS 0.58.3 terbaru + `InventoryProfilesNext`, pasang keybind, dan **scan kecocokan mod dengan server**). Salin 1 baris ini ke **Antigravity**:
 
 ```text
-Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Update Patch v2".
+Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Update Patch v3".
 ```
 
 ---
@@ -51,7 +51,7 @@ Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/ma
 ## Tautan cepat
 - **[Panduan lengkap & cara manual (`UPDATE_GUIDE.md`)](UPDATE_GUIDE.md)**
 - **[Release 1: Paket Low PC & High PC](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)**
-- **[Update Patch v2 (Terbaru): Mod SDS 0.58.3, NightFall, Spell Bullet, ShoulderSurfing & Keybind](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v2)**
+- **[Update Patch v3 (Terbaru): Mod SDS 0.58.3, Diet 19 Mod, InventoryProfilesNext, Keybind & Scan Server](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v3)**
 - **[Keybind: 1 preset tombol rapi (`options.txt`)](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind)**
 
 ---
