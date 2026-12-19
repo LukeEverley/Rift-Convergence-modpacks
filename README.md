@@ -1,10 +1,24 @@
-# The Seven Deadly Sins Modpack
+# Rift Convergence Modpack
 
-**Minecraft 1.21.1** | **NeoForge 21.1.268** | **Mod 0.58.3**
+**Minecraft 1.21.1** | **NeoForge 21.1.268** | **Release 2: rift-convergence 0.0.1**
 
 Semua pemain harus memakai versi yang sama supaya bisa gabung ke server. Tutup Minecraft dulu sebelum menjalankan perintah Antigravity di bawah.
 
+## Rift Convergence (Release 2, terbaru)
+
+Dunia baru, mod baru (`rift-convergence`), server baru. Pasang di **profil baru**. Jalur Seven Deadly Sins yang lama tetap ada di bawah dan tidak ikut berubah.
+
+1. Download paket dari **[Release 2](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-2)**: `SDS-Low-PC.mrpack` (PC biasa) atau `SDS-High-PC.mrpack` (PC kuat).
+2. Modrinth: **Add instance**, **From file**, pilih `.mrpack`. CurseForge atau TLauncher: buat profil NeoForge 21.1.268 baru.
+3. Salin 1 baris ini ke **Antigravity**. Dia membandingkan modmu dengan daftar resmi, mengunduh hanya yang beda, menghapus yang lama, dan menyamakannya dengan server. Jalankan lagi setiap ada update:
+
+```text
+Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Rift Convergence (Release 2)", prompt "Update dan sinkron mod".
+```
+
 ---
+
+## Seven Deadly Sins (jalur lama: Release 1 dan Patch v3, mod 0.58.3)
 
 ## 1. Baru pertama kali main?
 
@@ -50,6 +64,7 @@ Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/ma
 
 ## Tautan cepat
 - **[Panduan lengkap & cara manual (`UPDATE_GUIDE.md`)](UPDATE_GUIDE.md)**
+- **[Release 2 (Rift Convergence): Paket Low PC & High PC](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-2)**
 - **[Release 1: Paket Low PC & High PC](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-1)**
 - **[Update Patch v3 (Terbaru): Mod SDS 0.58.3, Diet 19 Mod, InventoryProfilesNext, Keybind & Scan Server](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/patch-v3)**
 - **[Keybind: 1 preset tombol rapi (`options.txt`)](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/keybind)**
