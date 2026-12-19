@@ -1,6 +1,6 @@
 # Rift Convergence Modpack
 
-**Minecraft 1.21.1** | **NeoForge 21.1.268** | **Release 2: rift-convergence 0.0.1**
+**Minecraft 1.21.1** | **NeoForge 21.1.268** | **Release 2: rift-convergence 0.0.2**
 
 Semua pemain harus memakai versi yang sama supaya bisa gabung ke server. Tutup Minecraft dulu sebelum menjalankan perintah Antigravity di bawah.
 

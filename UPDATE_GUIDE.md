@@ -6,7 +6,7 @@ Ada dua jalur. **Rift Convergence (Release 2)** adalah yang terbaru. **Seven Dea
 
 # Rift Convergence (Release 2)
 
-Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` 0.0.1. Semua pemain harus pakai versi yang sama.
+Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` 0.0.2. Semua pemain harus pakai versi yang sama.
 
 ## Yang berubah dari Release 1
 - Dunia baru **Rift Convergence**. Save Seven Deadly Sins lama tidak bisa dipakai di sini. Jangan dihapus, cukup tidak dibuka.
