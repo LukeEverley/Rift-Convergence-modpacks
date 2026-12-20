@@ -1,6 +1,6 @@
 # Rift Convergence Modpack
 
-**Minecraft 1.21.1** | **NeoForge 21.1.268** | **Release 2: rift-convergence 0.0.3**
+**Minecraft 1.21.1** | **NeoForge 21.1.268** | **Release 2: rift-convergence 0.0.3 | Rift Patch v0.0.1: 0.0.15**
 
 Semua pemain harus memakai versi yang sama supaya bisa gabung ke server. Tutup Minecraft dulu sebelum menjalankan perintah Antigravity di bawah.
 
@@ -14,6 +14,12 @@ Dunia baru, mod baru (`rift-convergence`), server baru. Pasang di **profil baru*
 
 ```text
 Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Rift Convergence (Release 2)", prompt "Update dan sinkron mod".
+```
+
+Sudah punya Release 2? Pakai **[Rift Patch v0.0.1](https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/rift-patch-v0.0.1)** (mod 0.0.15) dengan 1 baris ini:
+
+```text
+Baca https://raw.githubusercontent.com/LukeEverley/Seven-Deadly-Sins-Modpacks/master/UPDATE_GUIDE.md lalu jalankan bagian "Rift Patch v0.0.1".
 ```
 
 ---

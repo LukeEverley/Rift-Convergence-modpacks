@@ -6,7 +6,7 @@ Ada dua jalur. **Rift Convergence (Release 2)** adalah yang terbaru. **Seven Dea
 
 # Rift Convergence (Release 2)
 
-Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` 0.0.3. Semua pemain harus pakai versi yang sama.
+Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` 0.0.3 (Release 2); terbaru 0.0.15 lewat Rift Patch v0.0.1 di bawah. Semua pemain harus pakai versi yang sama.
 
 ## Yang berubah dari Release 1
 - Dunia baru **Rift Convergence**. Save Seven Deadly Sins lama tidak bisa dipakai di sini. Jangan dihapus, cukup tidak dibuka.
@@ -35,6 +35,34 @@ Mau ganti tombol? Ada di [release Keybind](https://github.com/LukeEverley/Seven-
 4. Jalankan game.
 
 **CurseForge atau TLauncher:** buat profil baru NeoForge `21.1.268` untuk 1.21.1 (RAM minimal 6 GB), tutup Minecraft, lalu jalankan prompt **Sinkron mod**. Dia akan menanyakan folder profil baru dan paket Low atau High, lalu memasang semuanya.
+
+## Rift Patch v0.0.1 (terbaru, mod 0.0.15)
+
+Tutup Minecraft dulu. Patch ini untuk yang sudah memasang Release 2 (0.0.3) dan juga untuk pemasangan baru. Jalankan prompt ini sekali, sudah mencakup semuanya.
+
+Isi patch: pohon skill (Epic Skills, Puffish, pohon TaCZ) dihapus dari paket dan server; kamera diganti ke Shoulder Surfing Reloaded + Camera Fixes (menggantikan Leawind); Erii bisa mempelajari semua sihir api, es, dark, dan void dari scroll; staff sihir memakai animasi battlestaff; Moryne mendapat Spectral Star Staff; sistem guild dan quest lama dimatikan; tombol dirapikan; perbaikan busur dan beban server.
+
+```text
+Sinkronkan mod Rift Convergence saya ke Rift Patch v0.0.1 dengan langkah ini, jangan menyentuh saves, resource pack, atau setelan lain:
+1. Cari folder profil Minecraft yang punya mods\ berisi rift-convergence-*.jar, di lokasi ini:
+   - Modrinth: %APPDATA%\ModrinthApp\profiles\*
+   - CurseForge: %USERPROFILE%\curseforge\minecraft\Instances\*
+   - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
+   JANGAN pilih profil yang hanya berisi The-Seven-Deadly-Sins-*.jar. Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu, berhenti dan tanyakan folder Minecraft saya.
+2. Tanyakan saya: paket Low PC atau High PC? Dan ini untuk bermain (klien) atau untuk server saya?
+3. Download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/rift-patch-v0.0.1/sds_mod_manifest.json ke %TEMP%\sds_manifest_patch.json.
+4. Tentukan daftar yang diharapkan dari "mods": paket Low = tier core + low; paket High = core + low + high. Untuk server hanya side "both".
+5. Scan <Profile>\mods\*.jar dan hitung SHA-256 tiap file. Bandingkan dengan daftar yang diharapkan (nama file dan "sha256").
+6. Hapus dari <Profile>\mods\ file .jar yang tidak ada di daftar yang diharapkan (termasuk rift-convergence-0.0.3.jar lama, mod pohon skill, dan Leawind). Sebutkan dulu daftar yang akan dihapus, jangan menyentuh file selain .jar. Khusus server: jangan hapus spark, servercore, dan packetfixer bila ada.
+7. Untuk setiap entri yang belum ada atau SHA-256-nya beda, download HANYA entri itu:
+   - source.type "modrinth", "github", atau "curseforge" (allow true): download dari source.url ke <Profile>\mods\<file>.
+   - source.type "embedded": download paket .mrpack pilihan dari https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/tag/release-2 (SDS-Low-PC.mrpack atau SDS-High-PC.mrpack, format ZIP) lalu ambil file itu dari overrides\mods\.
+   - source.type "curseforge" dengan allow false: buka source.page di browser, klik Download di halaman itu, pindahkan file ke <Profile>\mods\. Jika butuh login atau captcha, berhenti dan minta saya yang klik, sebutkan nama filenya. Jangan cari link unduhan dari tempat lain.
+   Setelah download, cek SHA-256 cocok dengan manifest; kalau tidak cocok, hapus file itu dan laporkan.
+8. Samakan dengan server: pastikan semua entri side "both" ada dan sama persis (nama dan SHA-256) dengan manifest. Mod side "client" tidak perlu ada di server. Laporkan mod server yang kurang atau berlebih.
+9. Khusus klien (lewati untuk server): download https://github.com/LukeEverley/Seven-Deadly-Sins-Modpacks/releases/download/rift-patch-v0.0.1/options.txt ke %TEMP%\sds_keybind_patch.txt. Jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, salin dulu sebagai <Profile>\options.txt.backup_keybind, lalu ganti HANYA baris yang diawali "key_" dengan nilai dari file itu untuk nama tombol yang sama dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Hapus file sementaranya.
+10. Hapus %TEMP%\sds_manifest_patch.json dan file sementara, lalu laporkan: mod diunduh, dilewati, dihapus, gagal, jumlah tombol keybind yang diperbarui, dan hasil pencocokan dengan server.
+```
 
 ## Update dan sinkron mod (semua launcher)
 
