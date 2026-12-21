@@ -1,20 +1,20 @@
 # Cara Pasang dan Update
 
-Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` **0.0.17** (Rift Patch v0.0.1). Semua pemain harus pakai versi yang sama.
+Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` **0.0.18** (Rift Patch v0.0.2). Semua pemain harus pakai versi yang sama.
 
 ## Download
 
-### ⬇️ [Rift Patch v0.0.1: pilih Low PC atau High PC](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.1)
+### ⬇️ [Rift Patch v0.0.2: pilih Low PC atau High PC](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.2)
 
 | Paket | Untuk |
 | :--- | :--- |
 | `SDS-Low-PC.mrpack` | PC atau laptop biasa. Tanpa shader dan efek berat |
 | `SDS-High-PC.mrpack` | PC kuat. Lengkap dengan shader dan efek visual |
 
-Semua ada di satu rilis ini: kedua paket, `sds_mod_manifest.json` (daftar mod resmi), `rift-convergence-0.0.17.jar`, dan `options.txt` (keybind, ikut terpasang oleh prompt di bawah).
+Semua ada di satu rilis ini: kedua paket, `sds_mod_manifest.json` (daftar mod resmi), `rift-convergence-0.0.18.jar`, dan `options.txt` (keybind, ikut terpasang oleh prompt di bawah).
 
 ## Isi patch
-Mod baru: Superb Warfare 0.8.9.1 (sengaja diturunkan agar cocok dengan Drone Warfare), SBW Drone Warfare, Drone Detector, Medical Remedies, GraveStone (nisan saat mati, menggantikan Corpse), dan SimpleBedrockModel 2.6.4. Armor musuh dihancurkan dulu baru darahnya turun, untuk semua senjata dan sihir. Erii bebas memakai kendaraan dan parry tanpa stamina. SevnSoul mengisi 1 peluru sihir tiap Perfect Dodge atau Parry. Sihir Shield Iron's dan barrier Esoteric menahan peluru dan ledakan. Tombol drone memakai Shift + tombol dan keybind dirapikan lagi. Sebelumnya: VeinMiner, kamera Shoulder Surfing, Erii belajar sihir dari scroll, busur untuk semua karakter, quest lama dimatikan.
+SevnSoul jadi tanker (saber kayu, shotgun double-barrel, serangan udara AC-130H lewat Artillery Indicator: klik kanan zoom, tahan klik kiri untuk konfirmasi, dua titik). Erii dan Moryne dapat senjata awal baru. HUD awakening jadi baris teks. Tentara dilemahkan, event perang dan sistem injury dimatikan. Tombol dirapikan: hanya tombol tempur dan penting yang aktif. Mod dihapus: EasyNPC, Dox Core dan Dox Lean, TaCZ Slings, born_in_chaos, MutantMonsters (dihapus otomatis oleh prompt update). Gunpack baru sds_gun.zip ikut terpasang oleh prompt. Rilis sebelumnya: [Rift Patch v0.0.1](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.1).
 
 ## Pasang pertama kali
 
@@ -38,18 +38,19 @@ Sinkronkan mod Rift Convergence saya dengan langkah ini, jangan menyentuh saves,
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu, berhenti dan tanyakan folder Minecraft saya.
 2. Tanyakan saya: paket Low PC atau High PC? Dan ini untuk bermain (klien) atau untuk server saya?
-3. Download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.1/sds_mod_manifest.json ke %TEMP%\sds_manifest_patch.json.
+3. Download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.2/sds_mod_manifest.json ke %TEMP%\sds_manifest_patch.json.
 4. Tentukan daftar yang diharapkan dari "mods": paket Low = tier core + low; paket High = core + low + high. Untuk server hanya side "both".
 5. Scan <Profile>\mods\*.jar dan hitung SHA-256 tiap file. Bandingkan dengan daftar yang diharapkan (nama file dan "sha256").
-6. Hapus dari <Profile>\mods\ file .jar yang tidak ada di daftar yang diharapkan (termasuk rift-convergence-0.0.x versi lama, Corpse, Superb Warfare 0.8.9.2, mod pohon skill, dan Leawind). Sebutkan dulu daftar yang akan dihapus, jangan menyentuh file selain .jar. Khusus server: jangan hapus spark, servercore, dan packetfixer bila ada.
+6. Hapus dari <Profile>\mods\ file .jar yang tidak ada di daftar yang diharapkan (termasuk rift-convergence-0.0.x versi lama, EasyNPC (easy_npc, easy_npc_bundle, easy_npc_config_ui), Dox Core dan Dox Lean, TaCZ Slings, born_in_chaos, MutantMonsters, Corpse, Superb Warfare 0.8.9.2, mod pohon skill, dan Leawind). Sebutkan dulu daftar yang akan dihapus, jangan menyentuh file selain .jar. Khusus server: jangan hapus spark, servercore, dan packetfixer bila ada.
 7. Untuk setiap entri yang belum ada atau SHA-256-nya beda, download HANYA entri itu:
    - source.type "modrinth", "github", atau "curseforge" (allow true): download dari source.url ke <Profile>\mods\<file>.
-   - source.type "embedded": download paket .mrpack pilihan dari https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.1 (SDS-Low-PC.mrpack atau SDS-High-PC.mrpack, format ZIP) lalu ambil file itu dari overrides\mods\.
+   - source.type "embedded": download paket .mrpack pilihan dari https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.2 (SDS-Low-PC.mrpack atau SDS-High-PC.mrpack, format ZIP) lalu ambil file itu dari overrides\mods\.
    - source.type "curseforge" dengan allow false: buka source.page di browser, klik Download di halaman itu, pindahkan file ke <Profile>\mods\. Jika butuh login atau captcha, berhenti dan minta saya yang klik, sebutkan nama filenya. Jangan cari link unduhan dari tempat lain.
    Setelah download, cek SHA-256 cocok dengan manifest; kalau tidak cocok, hapus file itu dan laporkan.
 8. Samakan dengan server: pastikan semua entri side "both" ada dan sama persis (nama dan SHA-256) dengan manifest. Mod side "client" tidak perlu ada di server. Laporkan mod server yang kurang atau berlebih.
-9. Khusus klien (lewati untuk server): download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.1/options.txt ke %TEMP%\sds_keybind_patch.txt. Jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, salin dulu sebagai <Profile>\options.txt.backup_keybind, lalu ganti HANYA baris yang diawali "key_" dengan nilai dari file itu untuk nama tombol yang sama dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Hapus file sementaranya.
-10. Hapus %TEMP%\sds_manifest_patch.json dan file sementara, lalu laporkan: mod diunduh, dilewati, dihapus, gagal, jumlah tombol keybind yang diperbarui, dan hasil pencocokan dengan server.
+9. Gunpack SevnSoul (klien dan server): download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.2/sds_gun.zip ke %TEMP%\sds_gun.zip, lalu ekstrak isinya ke <Profile>\tacz\sds_gun\ (di server: <Folder server>\tacz\sds_gun\). Jika folder sds_gun sudah ada, hapus dulu isinya lalu ganti penuh. Jangan menyentuh folder tacz lainnya (tacz_default_gun, daffas).
+10. Khusus klien (lewati untuk server): download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.2/options.txt ke %TEMP%\sds_keybind_patch.txt. Jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, salin dulu sebagai <Profile>\options.txt.backup_keybind, lalu ganti HANYA baris yang diawali "key_" dengan nilai dari file itu untuk nama tombol yang sama dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Hapus file sementaranya.
+11. Hapus %TEMP%\sds_manifest_patch.json, sds_gun.zip dan file sementara, lalu laporkan: mod diunduh, dilewati, dihapus, gagal, jumlah tombol keybind yang diperbarui, status gunpack, dan hasil pencocokan dengan server.
 ```
 
 ## Bergabung
