@@ -1,6 +1,6 @@
 # Cara Pasang dan Update
 
-Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` **0.0.19** (Rift Patch v0.0.3). Semua pemain harus pakai versi yang sama.
+Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` **0.0.20** (Rift Patch v0.0.4). Semua pemain harus pakai versi yang sama.
 
 ## Download
 
@@ -13,11 +13,11 @@ Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` **0.0.19** (Rift Pat
 
 Paket ada di rilis v0.0.2. Sesudah memasangnya, jalankan prompt **Update dan sinkron mod** untuk naik ke versi terbaru.
 
-### 🔄 [Sudah punya? Rift Patch v0.0.3](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.3)
-Berisi `rift-convergence-0.0.19.jar`, `sds_mod_manifest.json`, dan `options.txt` (keybind). Tidak perlu memasang ulang paket.
+### 🔄 [Sudah punya? Rift Patch v0.0.4](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.4)
+Berisi `rift-convergence-0.0.20.jar`, `sds_mod_manifest.json`, dan `options.txt` (keybind). Tidak perlu memasang ulang paket.
 
 ## Isi patch
-Menu baru **Rift Hub** (tombol G) dengan Techniques, Quest, dan FINANCIAL ADVICE (EN/ID). Quest board dengan voting bounty dan side mission. ZONK: REMASTERED dan TRUST ME BRO, keduanya dengan batas harian. Cerita baru yang ditemukan lewat penjelajahan, menggantikan campaign lama. Profil karakter ditulis ulang. Tombol hanya tempur dan penting. Rilis sebelumnya: [v0.0.2](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.2), [v0.0.1](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.1).
+Dodge dan parry muncul lagi di semua karakter. TRUST ME BRO dan quest board diperketat supaya tidak cepat kaya. Beberapa bug bounty dibereskan. Rilis sebelumnya: [v0.0.3](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.3), [v0.0.2](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.2), [v0.0.1](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.1).
 
 ## Pasang pertama kali
 
@@ -41,7 +41,7 @@ Sinkronkan mod Rift Convergence saya dengan langkah ini, jangan menyentuh saves,
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu, berhenti dan tanyakan folder Minecraft saya.
 2. Tanyakan saya: paket Low PC atau High PC? Dan ini untuk bermain (klien) atau untuk server saya?
-3. Download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.3/sds_mod_manifest.json ke %TEMP%\sds_manifest_patch.json.
+3. Download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.4/sds_mod_manifest.json ke %TEMP%\sds_manifest_patch.json.
 4. Tentukan daftar yang diharapkan dari "mods": paket Low = tier core + low; paket High = core + low + high. Untuk server hanya side "both".
 5. Scan <Profile>\mods\*.jar dan hitung SHA-256 tiap file. Bandingkan dengan daftar yang diharapkan (nama file dan "sha256").
 6. Hapus dari <Profile>\mods\ file .jar yang tidak ada di daftar yang diharapkan (termasuk rift-convergence-0.0.x versi lama, EasyNPC (easy_npc, easy_npc_bundle, easy_npc_config_ui), Dox Core dan Dox Lean, TaCZ Slings, born_in_chaos, MutantMonsters, Corpse, Superb Warfare 0.8.9.2, mod pohon skill, dan Leawind). Sebutkan dulu daftar yang akan dihapus, jangan menyentuh file selain .jar. Khusus server: jangan hapus spark, servercore, dan packetfixer bila ada.
@@ -52,7 +52,7 @@ Sinkronkan mod Rift Convergence saya dengan langkah ini, jangan menyentuh saves,
    Setelah download, cek SHA-256 cocok dengan manifest; kalau tidak cocok, hapus file itu dan laporkan.
 8. Samakan dengan server: pastikan semua entri side "both" ada dan sama persis (nama dan SHA-256) dengan manifest. Mod side "client" tidak perlu ada di server. Laporkan mod server yang kurang atau berlebih.
 9. Gunpack SevnSoul (klien dan server): download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.2/sds_gun.zip ke %TEMP%\sds_gun.zip, lalu ekstrak isinya ke <Profile>\tacz\sds_gun\ (di server: <Folder server>\tacz\sds_gun\). Jika folder sds_gun sudah ada, hapus dulu isinya lalu ganti penuh. Jangan menyentuh folder tacz lainnya (tacz_default_gun, daffas).
-10. Khusus klien (lewati untuk server): download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.3/options.txt ke %TEMP%\sds_keybind_patch.txt. Jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, salin dulu sebagai <Profile>\options.txt.backup_keybind, lalu ganti HANYA baris yang diawali "key_" dengan nilai dari file itu untuk nama tombol yang sama dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Hapus file sementaranya.
+10. Khusus klien (lewati untuk server): download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.4/options.txt ke %TEMP%\sds_keybind_patch.txt. Jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, salin dulu sebagai <Profile>\options.txt.backup_keybind, lalu ganti HANYA baris yang diawali "key_" dengan nilai dari file itu untuk nama tombol yang sama dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Hapus file sementaranya.
 11. Hapus %TEMP%\sds_manifest_patch.json, sds_gun.zip dan file sementara, lalu laporkan: mod diunduh, dilewati, dihapus, gagal, jumlah tombol keybind yang diperbarui, status gunpack, dan hasil pencocokan dengan server.
 ```
 
