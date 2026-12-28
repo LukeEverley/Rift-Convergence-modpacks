@@ -1,6 +1,6 @@
 # Cara Pasang dan Update
 
-Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` **0.0.21** (Rift Patch v0.0.5). Semua pemain harus pakai versi yang sama.
+Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` **0.0.22** (Rift Patch v0.0.6). Semua pemain harus pakai versi yang sama.
 
 ## Download
 
@@ -13,11 +13,23 @@ Minecraft 1.21.1, NeoForge 21.1.268, mod `rift-convergence` **0.0.21** (Rift Pat
 
 Paket ada di rilis v0.0.2. Sesudah memasangnya, jalankan prompt **Update dan sinkron mod** untuk naik ke versi terbaru.
 
-### 🔄 [Sudah punya? Rift Patch v0.0.5](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.5)
-Berisi `rift-convergence-0.0.21.jar`, `sds_mod_manifest.json`, dan `options.txt` (keybind). Tidak perlu memasang ulang paket.
+### 🔄 [Sudah punya? Rift Patch v0.0.6](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.6)
+Berisi `rift-convergence-0.0.22.jar`, `sds_mod_manifest.json`, dan `options.txt` (keybind). Tidak perlu memasang ulang paket.
 
 ## Isi patch
-Server mulai dari nol dengan lima dunia yang tersambung lewat robekan dimensi. Karakter baru: Louis. Erii dan Moryne disetarakan, HUD Heartforge SevnSoul kembali, dan mod lebih ringan. Dunia dan barang lama tidak dibawa. Rilis sebelumnya: [v0.0.4](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.4), [v0.0.3](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.3), [v0.0.2](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.2), [v0.0.1](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.1).
+Moryne dirombak, Louis lebih kuat, dan SevnSoul mendapat Raise Hell. Keybind disusun ulang: jongkok di Shift, daftar pemain di Tab, dan semua tombol keyboard laptop terisi. Ada 5 mod baru: Locator Bar, TobaccoCraft, dan tiga mod sihir untuk Moryne. Dunia dan barang tetap. Rilis sebelumnya: [v0.0.5](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.5), [v0.0.4](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.4), [v0.0.3](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.3), [v0.0.2](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.2), [v0.0.1](https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/tag/rift-patch-v0.0.1).
+
+## Tombol utama
+| Tombol | Fungsi | Tombol | Fungsi |
+| :--- | :--- | :--- | :--- |
+| Shift / Ctrl | Jongkok / lari | Alt | Dodge |
+| Klik kanan | Guard dan parry | R (tahan) | Roda stance |
+| Z / X / C | Skill / ultimate / jurus | Mouse 5 | Serangan dasar Moryne |
+| V | Reload | N | Eksekusi |
+| B (tahan) | Vein miner | Caps Lock | Kunci musuh |
+| G | Rift Hub | H | Ping lokasi |
+| M | Peta | Y | Emote karakter |
+| Koma | Push to talk | Shift kanan | Lihat semua tombol |
 
 ## Pasang pertama kali
 
@@ -41,7 +53,7 @@ Sinkronkan mod Rift Convergence saya dengan langkah ini, jangan menyentuh saves,
    - TLauncher / manual: %APPDATA%\.minecraft dan %APPDATA%\.minecraft\versions\*
    Jika ketemu lebih dari satu, tanyakan dulu mana yang dipakai. Jika tidak ketemu, berhenti dan tanyakan folder Minecraft saya.
 2. Tanyakan saya: paket Low PC atau High PC? Dan ini untuk bermain (klien) atau untuk server saya?
-3. Download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.5/sds_mod_manifest.json ke %TEMP%\sds_manifest_patch.json.
+3. Download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.6/sds_mod_manifest.json ke %TEMP%\sds_manifest_patch.json.
 4. Tentukan daftar yang diharapkan dari "mods": paket Low = tier core + low; paket High = core + low + high. Untuk server hanya side "both".
 5. Scan <Profile>\mods\*.jar dan hitung SHA-256 tiap file. Bandingkan dengan daftar yang diharapkan (nama file dan "sha256").
 6. Hapus dari <Profile>\mods\ file .jar yang tidak ada di daftar yang diharapkan (termasuk rift-convergence-0.0.x versi lama, EasyNPC (easy_npc, easy_npc_bundle, easy_npc_config_ui), Dox Core dan Dox Lean, TaCZ Slings, born_in_chaos, MutantMonsters, Corpse, Superb Warfare 0.8.9.2, mod pohon skill, dan Leawind). Sebutkan dulu daftar yang akan dihapus, jangan menyentuh file selain .jar. Khusus server: jangan hapus spark, servercore, dan packetfixer bila ada.
@@ -52,7 +64,7 @@ Sinkronkan mod Rift Convergence saya dengan langkah ini, jangan menyentuh saves,
    Setelah download, cek SHA-256 cocok dengan manifest; kalau tidak cocok, hapus file itu dan laporkan.
 8. Samakan dengan server: pastikan semua entri side "both" ada dan sama persis (nama dan SHA-256) dengan manifest. Mod side "client" tidak perlu ada di server. Laporkan mod server yang kurang atau berlebih.
 9. Gunpack SevnSoul (klien dan server): download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.2/sds_gun.zip ke %TEMP%\sds_gun.zip, lalu ekstrak isinya ke <Profile>\tacz\sds_gun\ (di server: <Folder server>\tacz\sds_gun\). Jika folder sds_gun sudah ada, hapus dulu isinya lalu ganti penuh. Jangan menyentuh folder tacz lainnya (tacz_default_gun, daffas).
-10. Khusus klien (lewati untuk server): download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.5/options.txt ke %TEMP%\sds_keybind_patch.txt. Jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, salin dulu sebagai <Profile>\options.txt.backup_keybind, lalu ganti HANYA baris yang diawali "key_" dengan nilai dari file itu untuk nama tombol yang sama dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Hapus file sementaranya.
+10. Khusus klien (lewati untuk server): download https://github.com/LukeEverley/Rift-Convergence-modpacks/releases/download/rift-patch-v0.0.6/options.txt ke %TEMP%\sds_keybind_patch.txt. Jika <Profile>\options.txt belum ada, salin langsung; jika sudah ada, salin dulu sebagai <Profile>\options.txt.backup_keybind, lalu ganti HANYA baris yang diawali "key_" dengan nilai dari file itu untuk nama tombol yang sama dan tambahkan baris "key_" yang belum ada. Jangan mengubah baris lain. Hapus file sementaranya.
 11. Hapus %TEMP%\sds_manifest_patch.json, sds_gun.zip dan file sementara, lalu laporkan: mod diunduh, dilewati, dihapus, gagal, jumlah tombol keybind yang diperbarui, status gunpack, dan hasil pencocokan dengan server.
 ```
 
